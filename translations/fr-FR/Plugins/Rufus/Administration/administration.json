@@ -2,7 +2,7 @@
     "global": {
         "error-codes": {
             "9ff3fdc4-b214-49db-8718-39c315e33d45": "Ce champ doit comporter au minimum {limit} caractères",
-            "EMAIL_CONTAINS_MORE_THAN_ONE_AT": "Cette adresse mail comporte plusieurs fois le symbole @",
+            "EMAIL_CONTAINS_MORE_THAN_ONE_AT": "Cette adresse e-mail contient plusieurs symboles {'@'}",
             "INVALID_DOMAIN": "Veuillez saisir un nom de domaine valide.",
             "INVALID_VAT_ID_STRUCTURE": "N° de TVA incorrect",
             "INVALID_ZIP_CODE_ERROR": "Le code postal doit comporter exactement {length} caractères",
@@ -16,16 +16,16 @@
     "shop-configuration": {
         "finished": {
             "heading": "Tout est terminé!",
-            "label-button-open": "Ouvrez votre boutique",
-            "phrase": "Votre boutique est prête! Allez-y et explorez votre nouvelle boutique Shopware 6."
+            "label-button-open": "Ouvrir votre boutique",
+            "phrase": "Votre boutique est prête ! Découvrez votre nouvelle boutique Shopware 6."
         },
         "form": {
-            "info-save-finished": "Enregistrer les valeurs par défaut",
+            "info-save-finished": "Enregistrement des valeurs par défaut",
             "label-button-save": "Enregistrer comme valeurs par défaut",
             "label-currency": "Devise par défaut de la boutique",
             "label-language": "Langue par défaut de la boutique",
-            "paragraph-change-notification": "Ce sont les paramètres par défaut et ne peuvent pas être modifiés par la suite.",
-            "paragraph-information": "Nous n'avons besoin que de quelques informations supplémentaires, alors nous pouvons commencer!"
+            "paragraph-change-notification": "Ces paramètres par défaut ne pourront plus être modifiés par la suite.",
+            "paragraph-information": "Nous avons encore besoin de quelques informations."
         },
         "headline": {
             "setup": "CONFIGURATION"
@@ -58,26 +58,26 @@
             },
             "saas-paypal-payment-card": {
                 "anchorText": "En savoir plus sur PayPal",
-                "bottomText": "Développez votre activité avec PayPal sur une plateforme tout-en-un sécurisée et fiable, que ce soit en ligne ou physique. Vous pouvez également bénéficier d'autres solutions PayPal, telles que le financement des entreprises ou la Business Debit Mastercard.",
-                "connectRequest": "Inscrivez-vous avec votre compte PayPal pour permettre aux clients de payer avec les modes de paiement PayPal.",
+                "bottomText": "Développez votre activité avec PayPal sur une plateforme tout-en-un sécurisée et fiable, en ligne comme en magasin. Vous pouvez également bénéficier d’autres solutions PayPal, telles que le financement des entreprises ou la Business Debit Mastercard.",
+                "connectRequest": "Connectez-vous à votre compte PayPal pour permettre à vos clients d’utiliser les modes de paiement PayPal.",
                 "create-referral": {
                     "error": "Aucune connexion n'a pu être établie avec PayPal. Réessayez plus tard."
                 },
                 "iconText": "+ bien d'autres",
-                "testHintOrders": "Vous serez connecté à un compte démo lorsque vous paierez les commandes de test. Par conséquent, les commandes tests n'apparaîtront pas sur votre tableau de bord PayPal.",
+                "testHintOrders": "Vous serez connecté à un compte de démonstration lorsque vous paierez des commandes de test. Ces commandes n’apparaîtront donc pas dans votre tableau de bord PayPal.",
                 "testHintSignUp": "Si vous souhaitez simplement tester PayPal, il n'est pas nécessaire de vous inscrire.",
                 "testMode": "Mode test",
-                "text": "Avec plus de 390 millions de clients dans le monde, PayPal permet à vos clients de payer exactement comme ils le souhaitent : avec PayPal, une carte de débit ou de crédit, des versements PayPal et de nombreux modes de paiement locaux tels que le prélèvement SEPA, le paiement sur facture ou BLIK. Avec Zettle by PayPal, vous pouvez également accepter les paiements sans contact au point de vente et par code QR."
+                "text": "Avec plus de 390 millions de clients dans le monde, PayPal permet à vos clients de payer comme ils le souhaitent : avec PayPal, une carte de débit ou de crédit, le paiement en plusieurs fois PayPal ou de nombreux modes de paiement locaux tels que le prélèvement SEPA, le paiement sur facture ou BLIK. Avec Zettle by PayPal, vous pouvez également accepter les paiements sans contact en point de vente et par code QR."
             },
             "saas-product-updates": {
                 "markAllAsRead": "Marquer tout comme lu",
                 "moreDetails": "Plus de détails",
                 "relativeTime": {
-                    "daysAgo": "Il y a {count} jours | Il y a {count} jours",
+                    "daysAgo": "Il y a {count} jour | Il y a {count} jours",
                     "today": "Aujourd'hui"
                 },
                 "title": "Quoi de neuf",
-                "triggerAriaLabel": "mises à jour des produits",
+                "triggerAriaLabel": "Mises à jour de Shopware",
                 "variant": {
                     "announcement": "Annonce",
                     "feature": "Nouvelle fonctionnalité",
@@ -85,53 +85,53 @@
                 }
             },
             "saas-rufus-custom-domain-link": {
-                "labelLink": "Configurer le Domaine personnalisé"
+                "labelLink": "Configurer un domaine personnalisé"
             },
             "saas-rufus-dashboard-checklist": {
-                "headline": "Préparez votre boutique : cette checklist va vous y aider",
+                "headline": "Préparez le lancement de votre boutique !",
                 "launchBusiness": "Lancez votre entreprise"
             },
             "saas-rufus-dashboard-test-orders": {
                 "activeStorefront": {
-                    "storefrontOrderCta": "Création d'une commande de test dans la vitrine",
+                    "storefrontOrderCta": "Créer une commande de test dans la boutique en ligne",
                     "textConstruction": "Créez des commandes de test via les liens ci-dessous. Les commandes de test ne sont pas ajoutées au chiffre d'affaires de votre boutique.",
                     "textLive": "Créez des commandes de test via le lien ci-dessous. Les commandes de test ne sont pas ajoutées au chiffre d'affaires de votre boutique."
                 },
-                "adminOrderCta": "Création d'une commande de test manuelle via le module de commande",
-                "textAdminTestOrders": "Créez manuellement une commande de test via le lien ci-dessous. Pour les commandes de tests, aucune part des revenus ne sera accumulée.",
+                "adminOrderCta": "Créer manuellement une commande de test dans le module Commandes",
+                "textAdminTestOrders": "Créez manuellement une commande de test via le lien ci-dessous. Aucune commission sur le chiffre d’affaires ne sera due pour les commandes de test.",
                 "title": "Testez votre processus de commande"
             },
             "saas-rufus-dev-sandbox-dashboard": {
                 "apiIntegrationDocs": "Guide de l'API d'intégration",
-                "apiIntro": "Créez des vitrines ou des intégrations à l'aide de notre API",
-                "apiReferenceLink": "Référence d'API",
+                "apiIntro": "Créez des boutiques en ligne ou des intégrations à l’aide de notre API",
+                "apiReferenceLink": "Référence de l’API",
                 "apiStorefrontDocs": "Guide de l'API Storefront",
                 "apiTitle": "Démarrez avec l'API",
-                "appCustomEntitiesDocs": "Création et stockage de données personnalisées",
-                "appIntro": "Créez les premières applications et lancez-vous rapidement grâce à l'un de nos guides de démarrage",
-                "appSDKDocs": "Élargir l'administration",
+                "appCustomEntitiesDocs": "Créer et stocker des données personnalisées",
+                "appIntro": "Créez vos premières applications et lancez-vous rapidement grâce à l’un de nos guides de démarrage",
+                "appSDKDocs": "Étendre les fonctionnalités de l’administration",
                 "appTitle": "Créez votre première application",
                 "appWebhookDocs": "Utiliser les Webhooks et l'API REST",
                 "cliConfigComment": "//Configuration du projet à l'aide de vos identifiants",
                 "cliInstallComment": "//Installation de la CLI",
                 "cliIntroText": "La CLI vous aidera à créer et à installer des applications Shopware",
-                "cliReleasesLink": "dernières parutions",
-                "cliReleasesText": "ou consultez notre {linkText}",
-                "contributeIntro": "Shopware est un projet open source. Signalez des problèmes ou contribuez à la base de code, nous vous cherchons !",
+                "cliReleasesLink": "dernières versions",
+                "cliReleasesText": "ou consultez nos {linkText}",
+                "contributeIntro": "Shopware est un projet open source. Signalez des problèmes ou contribuez au code : votre aide est la bienvenue !",
                 "contributeLink": "Shopware sur GitHub",
                 "contributeTitle": "Impliquez-vous et contribuez",
                 "discordLink": "Shopware sur Discord",
                 "documentationLink": "Documentation pour les développeurs",
-                "introDescription": "C'est votre maison et votre terrain de jeu pour commencer à développer des extensions, utiliser l'API de Shopware ou simplement explorer ce qui existe.",
+                "introDescription": "Cet espace de travail et d’expérimentation vous permet de commencer à développer des extensions, d’utiliser l’API Shopware ou simplement de découvrir les possibilités offertes.",
                 "introTitle": "Bienvenue dans votre sandbox pour développeurs !",
-                "slackIntro": "Notre communauté Discord active est ouverte à tous les développeurs Shopware (et à ceux qui le seront) pour participer, discuter et obtenir de l'aide.",
+                "slackIntro": "Notre communauté Discord accueille tous les développeurs Shopware, débutants ou confirmés, pour échanger et obtenir de l’aide.",
                 "slackTitle": "Joignez-vous à la communauté",
                 "toggleLabel": "Afficher le tableau de bord sandbox pour les développeurs",
                 "videoTutorialLink": "Tutoriels vidéo pour développeurs"
             },
             "saas-rufus-going-live-success-modal": {
                 "labelBackBtn": "Retourner au tableau de bord",
-                "labelStoreLink": "Jetez un œil à votre nouvelle boutique",
+                "labelStoreLink": "Découvrir votre nouvelle boutique",
                 "textIsGoingLive": "L'ouverture de votre boutique peut prendre quelques instants.",
                 "textSuccess": "Votre boutique a été lancée avec succès.",
                 "titleIsGoingLive": "Lancement de votre boutique",
@@ -140,38 +140,38 @@
             "saas-rufus-storefront-locked": {
                 "contactLinkLabel": "Nous contacter",
                 "contactLinkUrl": "https://ecommerce.shopware.com/fragen-zur-sperrung",
-                "contactSupportTeam": "Veuillez vous adresser à notre service d'assistance afin que nous puissions identifier le problème et le résoudre ensemble. Vous serez de nouveau en ligne très rapidement.",
-                "titleSalesChannelsLocked": "Vos canaux de vente et les storefronts correspondants ont été bloqués pour différentes raisons et se trouvent actuellement hors ligne."
+                "contactSupportTeam": "Veuillez contacter notre équipe d’assistance. Nous trouverons une solution ensemble pour remettre votre boutique en ligne dès que possible.",
+                "titleSalesChannelsLocked": "Vos canaux de vente et les boutiques en ligne correspondantes ont été bloqués pour différentes raisons et sont hors ligne."
             },
             "saas-uptime-status": {
                 "incidentStatus": {
                     "IDENTIFIED": "Identifié",
-                    "INVESTIGATING": "Enquête",
+                    "INVESTIGATING": "Analyse en cours",
                     "MONITORING": "Surveillance",
                     "RESOLVED": "Résolu"
                 },
                 "maintenanceStatus": {
                     "INPROGRESS": "En cours",
-                    "NOTSTARTEDYET": "Planifié"
+                    "NOTSTARTEDYET": "Planifiée"
                 },
                 "sectionIncidents": "Incidents actifs",
                 "sectionMaintenances": "Maintenance planifiée",
                 "statusOperational": "Opérationnel",
                 "statusOperationalDescription": "Tous les systèmes Shopware SaaS sont opérationnels.",
-                "statusPageAriaLabel": "Ouvrez la page d'état de Shopware",
+                "statusPageAriaLabel": "Ouvrir la page d’état de Shopware",
                 "title": "État"
             },
             "sw-email-address-field": {
-                "disabledHelpText": "Installez « Domaines personnalisés » pour pouvoir configurer votre messagerie."
+                "disabledHelpText": "Configurez des domaines personnalisés pour pouvoir modifier l’adresse d’expédition de vos e-mails."
             },
             "sw-rufus-payment-method-lock": {
                 "error-admin-lock": {
-                    "message": "Vos coordonnées bancaires présentent visiblement un problème car aucun paiement n'a été enregistré. <b>Merci de rétablir la connexion de PayPal à votre compte dans les prochaines 24 heures</b> afin de maintenir votre boutique en ligne et de continuer à en garantir l'accès à vos clients. | Vos coordonnées bancaires présentent visiblement un problème car aucun paiement n'a été enregistré. <b>Merci de rétablir la connexion de PayPal à votre compte dans un délai de {days} jours</b> afin de maintenir votre boutique en ligne et de continuer à en garantir l'accès à vos clients.",
-                    "title": "Une erreur s'est produite lors du prélèvement de vos redevances. Votre boutique sera bloquée dans un jour : veuillez vérifier vos coordonnées bancaires. | Une erreur s'est produite lors du prélèvement de vos redevances. Votre boutique sera bloquée dans {days} jours : veuillez vérifier vos coordonnées bancaires."
+                    "message": "Un problème semble affecter vos informations de facturation, car vos paiements ont été suspendus. Votre abonnement ne peut pas se poursuivre sans paiement actif. <b>Rétablissez votre connexion PayPal dans les prochaines 24 heures pour conserver votre abonnement</b>, maintenir votre boutique en ligne et permettre à vos clients d’y accéder. | Un problème semble affecter vos informations de facturation, car vos paiements ont été suspendus. Votre abonnement ne peut pas se poursuivre sans paiement actif. <b>Rétablissez votre connexion PayPal dans les {days} prochains jours pour conserver votre abonnement</b>, maintenir votre boutique en ligne et permettre à vos clients d’y accéder.",
+                    "title": "Une erreur s’est produite lors du prélèvement de vos frais. Votre boutique sera bloquée dans un jour : vérifiez vos informations de paiement. | Une erreur s’est produite lors du prélèvement de vos frais. Votre boutique sera bloquée dans {days} jours : vérifiez vos informations de paiement."
                 },
                 "error-complete-lock": {
-                    "message": "En l'absence de coordonnées bancaires valides, votre projet ne sera pas prolongé et votre boutique restera hors ligne. Afin de rétablir l'accès à votre boutique, veuillez ouvrir un nouveau compte PayPal pour votre société. Cliquez à cet effet sur le bouton situé en bas. Il vous redirigera automatiquement vers PayPal.",
-                    "title": "Votre boutique est hors ligne ! Vos coordonnées bancaires sont incorrectes ou en fin de validité depuis plus de 7 jours."
+                    "message": "Votre boutique restera hors ligne tant qu’aucun mode de paiement valide n’aura été défini. Pour la remettre en ligne, enregistrez un compte PayPal valide pour votre entreprise. Cliquez sur le bouton ci-dessous : vous serez automatiquement redirigé vers PayPal.",
+                    "title": "Votre boutique a été mise hors ligne ! Vos informations de facturation étaient incorrectes ou invalides depuis plus de 7 jours."
                 }
             },
             "sw-url-select": {
@@ -190,9 +190,9 @@
             "sw-extension": {
                 "component": {
                     "saas-rufus-private-app-upload": {
-                        "alertUploadModal": "Il n'est pas possible de télécharger des extensions une fois qu'elles ont été chargées. Conservez une copie de l'extension sur votre système local.",
+                        "alertUploadModal": "Vous ne pourrez plus télécharger les extensions une fois celles-ci importées. Conservez une copie de chaque extension sur votre ordinateur.",
                         "alreadyInstalledModal": {
-                            "description": "L'extension « <b>{appName}</b> » est déjà installée. Voulez-vous mettre à jour la version installée avec la version récemment téléchargée ?",
+                            "description": "L’extension « <b>{appName}</b> » est déjà installée. Voulez-vous remplacer la version installée par celle que vous venez d’importer ?",
                             "updateButton": "Mettre à jour"
                         },
                         "continue": "Continuer",
@@ -200,40 +200,40 @@
                             "description": "Les failles suivantes doivent être corrigées pour que votre extension soit opérationnelle.",
                             "download": "Télécharger le journal des erreurs",
                             "header": "Le contrôle de sécurité pour cette extension a échoué",
-                            "tryAgain": "Essayez à nouveau"
+                            "tryAgain": "Réessayer"
                         },
-                        "fileInputBackgroundMessage": "Choisissez le fichier zip d'extension à télécharger",
-                        "fileInputLabel": "Téléverser",
+                        "fileInputBackgroundMessage": "Sélectionnez le fichier ZIP de l’extension à importer",
+                        "fileInputLabel": "Importer",
                         "loadingModal": {
                             "description": "Cela peut prendre jusqu'à une minute...",
                             "descriptionUpdate": "Cela peut prendre jusqu'à une minute...",
-                            "header": "Téléchargement et installation de l'extension",
-                            "headerUpdate": "Téléchargement et mise à jour de l'extension"
+                            "header": "Importation et installation de l’extension",
+                            "headerUpdate": "Importation et mise à jour de l’extension"
                         },
                         "selectFileModal": {
-                            "description": "Téléchargez une nouvelle extension ou mettez à jour l'une de vos extensions déjà installées en fournissant une version différente de celle-ci.",
+                            "description": "Importez une nouvelle extension ou mettez à jour une extension déjà installée en fournissant une autre version.",
                             "descriptionUpdate": "Mettez à jour cette extension en fournissant une version différente de celle-ci.",
-                            "header": "Télécharger une extension privée",
+                            "header": "Importer une extension privée",
                             "headerUpdate": "Mettre à jour l'extension privée"
                         },
                         "successModal": {
-                            "description": "Vous pouvez le trouver dans votre liste d'extensions.",
-                            "descriptionUpdate": "Vous pouvez le trouver dans votre liste d'extensions.",
+                            "description": "Vous la trouverez dans votre liste d’extensions.",
+                            "descriptionUpdate": "Vous la trouverez dans votre liste d’extensions.",
                             "header": "Extension installée avec succès",
                             "headerUpdate": "Extension mise à jour avec succès"
                         },
                         "tooltip": "Cette fonctionnalité est toujours en version bêta. Les fonctionnalités peuvent être limitées et des erreurs peuvent survenir.",
-                        "warningUploadModal": "Je comprends que les extensions qui ne figurent pas dans la boutique Shopware peuvent présenter un risque pour ma boutique."
+                        "warningUploadModal": "Je comprends que les extensions qui ne figurent pas dans le Shopware Store peuvent présenter un risque pour ma boutique."
                     },
                     "sw-extension-card-base": {
                         "incompatibleLabel": "(incompatible)",
                         "incompatibleTooltip": "Cette application n'est pas compatible avec la dernière version de Shopware. L'application sera automatiquement mise à jour lorsqu'une version compatible sera disponible."
                     },
                     "sw-extension-card-bought": {
-                        "incompatibilityExpected": "Incompatibilité avec la prochaine version {nextMajorVersion} de Shopware attendue"
+                        "incompatibilityExpected": "Incompatibilité prévue avec la prochaine version {nextMajorVersion} de Shopware"
                     },
                     "sw-self-maintained-extension-card": {
-                        "privateAppLabel": "Privé",
+                        "privateAppLabel": "Privée",
                         "updateLabel": "Mettre à jour"
                     }
                 },
@@ -257,10 +257,10 @@
                         "message": "Vous devez accepter nos conditions générales pour continuer."
                     },
                     "SAAS_EXTENSION_CANCELLATION__NOT_POSSIBLE": {
-                        "message": "La prolongation ne peut pas être annulée."
+                        "message": "L’abonnement à l’extension ne peut pas être résilié."
                     },
                     "SAAS_EXTENSION_CANCELLATION__STILL_IN_USE": {
-                        "message": "L'extension ne peut pas être annulée car elle est toujours utilisée."
+                        "message": "L’abonnement à l’extension ne peut pas être résilié, car l’extension est toujours utilisée."
                     },
                     "SAAS_EXTENSION_DOWNLOAD__NOT_ALLOWED": {
                         "message": "Votre boutique n'est pas autorisée à télécharger l'extension."
@@ -272,7 +272,7 @@
                         "message": "Le panier n'est pas valide car aucun pays n'a été attribué à votre entreprise."
                     },
                     "SAAS_EXTENSION_INVALID_BASKET__INVALID_ORDER_POSITION": {
-                        "message": "Le panier n'est pas valide en raison d'une position de commande non valide."
+                        "message": "Le panier n’est pas valide, car une ligne de commande n’est pas valide."
                     },
                     "SAAS_EXTENSION_INVALID_BASKET__MULTIPLE_LICENSES_OR_LICENSE_ALREADY_OWNED": {
                         "message": "Le panier n'est pas valide car il contient plusieurs licences ou une licence déjà détenue."
@@ -284,11 +284,11 @@
                         "message": "Le solde disponible est insuffisant."
                     },
                     "SAAS_EXTENSION_ORDER__NOT_ALLOWED_PRICE_MODEL": {
-                        "message": "Le modèle de prix sélectionné n'est pas autorisé pour l'extension."
+                        "message": "Le modèle tarifaire sélectionné n’est pas autorisé pour cette extension."
                     },
                     "SAAS_EXTENSION_ORDER__NO_DEFAULT_PAYMENT_MEAN": {
-                        "labelLink": "Configurer le paiement par défaut",
-                        "message": "Aucun moyen de paiement par défaut n'est disponible."
+                        "labelLink": "Configurer le mode de paiement par défaut",
+                        "message": "Aucun mode de paiement par défaut n’est disponible."
                     },
                     "SAAS_EXTENSION_RATING__ALREADY_RATED": {
                         "message": "L'extension a déjà été évaluée."
@@ -297,7 +297,7 @@
                         "message": "Votre évaluation n'a pas pu être enregistrée car l'extension associée n'est pas valide."
                     },
                     "SAAS_EXTENSION_REQUEST__INVALID_CONTENT": {
-                        "message": "Les données de demande requises sont manquantes ou non valides."
+                        "message": "Des données obligatoires de la requête sont manquantes ou invalides."
                     },
                     "SAAS_EXTENSION_RESSOURCE_NOT_FOUND__BINARY": {
                         "message": "Les fichiers d'extension sont introuvables."
@@ -313,11 +313,11 @@
                     "component": {
                         "sw-extension-buy-modal": {
                             "alertCanNotBuy": {
-                                "inOrderToPurchase": "Pour ajouter cette extension, vous devez révoquer l'annulation de votre plan à l'étape suivante."
+                                "inOrderToPurchase": "Pour ajouter cette extension, vous devez annuler la résiliation de votre abonnement à l’étape suivante."
                             },
                             "revokeCancellationModal": {
-                                "paragraph": "Pour ajouter cette extension, vous devez annuler l'annulation de votre plan. Votre plan {bookedPlanLabel} restera alors actif après confirmation.",
-                                "revokeButtonLabel": "Révoquer l'annulation et ajouter une extension"
+                                "paragraph": "Pour ajouter cette extension, vous devez annuler la résiliation de votre abonnement. Votre abonnement {bookedPlanLabel} restera actif après confirmation.",
+                                "revokeButtonLabel": "Annuler la résiliation et ajouter l’extension"
                             }
                         }
                     }
@@ -329,7 +329,7 @@
             },
             "sw-help-sidebar": {
                 "copyAccessLink": "Copier le lien d'accès",
-                "error": "Quelque chose s'est mal passé. Veuillez réessayer.",
+                "error": "Une erreur s’est produite. Veuillez réessayer.",
                 "generateAccessLink": "Générer un lien d'accès",
                 "regenerateAccessLink": "Régénérer le lien d'accès",
                 "supportRequiresPaidEdition": "Vous devez disposer d'une édition payante active pour pouvoir créer des demandes d'assistance. Si vous n'en avez pas encore, n'hésitez pas à poser vos questions dans notre chat d'assistance ou sur les forums Shopware."
@@ -337,7 +337,7 @@
             "sw-mail-template": {
                 "detail": {
                     "sidebar": {
-                        "onlyAdminEmailCanBeUsed": "Pendant la période d'essai, seule l'adresse e-mail de l'administrateur peut être utilisée pour l'envoi du test."
+                        "onlyAdminEmailCanBeUsed": "Pendant la période d’essai, l’e-mail de test ne peut être envoyé qu’à l’adresse de l’administrateur."
                     }
                 }
             },
@@ -347,10 +347,10 @@
                     "textNewTestOrder": "Nouvelle commande de test"
                 },
                 "createBase": {
-                    "testOrderHint": "Parce que votre boutique n'est pas encore en ligne, seules des commandes tests peuvent être créées. Shopware ne vous facturera pas les commandes de test et ne percevra aucune part des revenus."
+                    "testOrderHint": "Votre boutique n’étant pas encore en ligne, seules des commandes de test peuvent être créées. Shopware ne vous les facturera pas et ne percevra aucune commission sur le chiffre d’affaires correspondant."
                 },
                 "detailBase": {
-                    "testOrderHint": "Commande de test - aucune part des revenus n'est due."
+                    "testOrderHint": "Commande de test : aucune commission sur le chiffre d’affaires n’est due."
                 },
                 "list": {
                     "buttonAddTestOrder": "Ajouter une commande de test"
@@ -363,28 +363,28 @@
                 }
             },
             "sw-settings-language-list": {
-                "deleteCommunityLanguageTooltip": "La suppression des langues communautaires n'est pas possible."
+                "deleteCommunityLanguageTooltip": "Les langues fournies par la communauté ne peuvent pas être supprimées."
             },
             "sw-settings-payment": {
                 "applePayModal": {
-                    "description": "Apple Pay nécessite qu'un fichier d'association de domaine soit diffusé à une URL connue. Choisissez le fournisseur de paiement qui doit fournir ce fichier pour votre vitrine.",
-                    "labelSource": "Source d'association de domaines",
+                    "description": "Apple Pay exige qu’un fichier d’association de domaine soit accessible à une URL précise. Choisissez le prestataire de paiement qui fournira ce fichier pour votre boutique en ligne.",
+                    "labelSource": "Source du fichier d’association de domaine",
                     "optionMollie": "Mollie",
                     "optionPayPal": "PayPal (par défaut)",
-                    "saveError": "Impossible d'enregistrer la source d'association de domaines Apple Pay.",
-                    "saveSuccess": "La source d'association de domaines Apple Pay a été enregistrée avec succès.",
-                    "title": "Association de domaines Apple Pay"
+                    "saveError": "Impossible d’enregistrer la source du fichier d’association de domaine Apple Pay.",
+                    "saveSuccess": "La source du fichier d’association de domaine Apple Pay a été enregistrée.",
+                    "title": "Association de domaine Apple Pay"
                 },
                 "configureApplePay": "Configurer Apple Pay"
             },
             "swag-migration": {
                 "resetMigrationConfirmDialog": {
-                    "content": "Génial ! Veuillez ensuite terminer la migration afin de nettoyer/ranger les fichiers temporaires/provisoires et non utilisés. <b>Attention :</b> La fermeture de la migration est définitive Vous ne pourrez plus effectuer de nouvelle migration."
+                    "content": "Terminons maintenant votre migration en supprimant les fichiers temporaires et les données inutilisées. <b>Attention :</b> La finalisation de la migration est irréversible. Vous ne pourrez plus migrer de données vers ce système."
                 }
             },
             "swag-paypal-pos": {
                 "connection": {
-                    "buttonConnect": "Connectez-vous à Zettle",
+                    "buttonConnect": "Se connecter à Zettle",
                     "error": {
                         "disclaimer": "Code d'erreur :",
                         "headline": "La connexion avec Zettle n'a pas pu être établie.",
@@ -402,11 +402,11 @@
                 "headingDefaultDomains": "Domaine par défaut | Domaines par défaut",
                 "headlineNoCustomDomains": "Aucun domaine personnalisé n'est connecté",
                 "mainMenuItemGeneral": "Domaines",
-                "messageDeleteErrorDefaultMailer": "Il est impossible de supprimer le domaine car il est utilisé en tant qu' adresse e-mail d'exploitant de site.",
+                "messageDeleteErrorDefaultMailer": "Impossible de supprimer ce domaine, car il est utilisé dans l’adresse d’expédition des e-mails.",
                 "messageDeleteErrorDefaultMailerAction": "Modifier les paramètres de messagerie",
                 "messageDeleteErrorGeneric": "Impossible de supprimer le domaine",
                 "messageDeleteErrorSalesChannelDomain": "Il est impossible de supprimer le domaine car il est utilisé en tant que domaine de canal de vente.",
-                "messageLoadingError": "Impossible de télécharger à nouveau les Domaines personnalisés",
+                "messageLoadingError": "Impossible d’actualiser les domaines personnalisés.",
                 "unverified": "Non vérifié"
             },
             "sw-rufus-settings-domains-card": {
@@ -415,57 +415,57 @@
                 "badgeUnverified": "Non vérifié",
                 "badgeValid": "Valide",
                 "badgeVerified": "Vérifié",
-                "buttonDisableMailing": "Désactiver le mailing",
-                "buttonEnableMailing": "Activer le mailing",
+                "buttonDisableMailing": "Désactiver l’envoi d’e-mails",
+                "buttonEnableMailing": "Activer l’envoi d’e-mails",
                 "buttonRemoveDomain": "Supprimer le domaine",
                 "buttonRemoveRedirect": "Supprimer la redirection",
-                "confirmDescriptionDisableMailing": "Êtes-vous sûr de vouloir désactiver le mailing pour ce domaine ? Toutes les configurations d'envoi seront perdues.",
+                "confirmDescriptionDisableMailing": "Voulez-vous vraiment désactiver l’envoi d’e-mails pour ce domaine ? Toute la configuration d’envoi sera perdue.",
                 "confirmDescriptionRemoveDomain": "Êtes-vous sûr de vouloir supprimer définitivement ce domaine et toutes ses configurations ? Cette action ne peut pas être annulée.",
                 "descriptionAAAARecords": "Pointe vers l'adresse IP du serveur (v6)",
                 "descriptionARecords": "Pointe vers l'adresse IP du serveur (v4)",
                 "descriptionCnameRecord": "Alias pour le nom de domaine",
                 "descriptionConfigureRedirect": "Configurez ce domaine pour rediriger tout le trafic vers un autre domaine.",
-                "descriptionDisableMailing": "Désactivez définitivement le mailing pour ce domaine.",
-                "descriptionEnableMailing": "Activez le mailing pour envoyer des e-mails à vos clients depuis ce domaine.",
-                "descriptionMailing": "Ajoutez les enregistrements DNS suivants pour activer le mailing pour ce domaine.",
+                "descriptionDisableMailing": "Désactivez définitivement l’envoi d’e-mails pour ce domaine.",
+                "descriptionEnableMailing": "Activez l’envoi d’e-mails pour contacter vos clients depuis ce domaine.",
+                "descriptionMailing": "Ajoutez les enregistrements DNS suivants pour activer l’envoi d’e-mails depuis ce domaine.",
                 "descriptionOwnership": "Ajoutez l'enregistrement DNS suivant pour vérifier la propriété de ce domaine.",
                 "descriptionOwnershipRecord": "Prouve la propriété du domaine",
                 "descriptionRedirectTarget": "Ce domaine est la cible de redirection d'un autre domaine et ne peut pas être configuré pour la redirection.",
                 "descriptionRemoveDomain": "Supprimez définitivement ce domaine et toute sa configuration. Cette action ne peut pas être annulée.",
                 "descriptionRemoveRedirect": "Supprimez définitivement la configuration de redirection pour ce domaine.",
-                "descriptionRouting": "Ajoutez les enregistrements DNS suivants pour acheminer votre domaine personnalisé.",
+                "descriptionRouting": "Ajoutez les enregistrements DNS suivants pour configurer le routage de votre domaine personnalisé.",
                 "errorDeleteDomain": "Impossible de supprimer le domaine personnalisé.",
                 "errorDeleteRedirect": "Impossible de supprimer la configuration de redirection.",
-                "errorDisableMailing": "Impossible de désactiver l'envoi.",
-                "errorEnableMailing": "Impossible d'activer le mailing.",
+                "errorDisableMailing": "Impossible de désactiver l’envoi d’e-mails.",
+                "errorEnableMailing": "Impossible d’activer l’envoi d’e-mails.",
                 "errorSaveRedirect": "Impossible d'enregistrer la configuration de redirection.",
-                "headlineMailingNotEnabled": "L'envoi n'est pas activé",
-                "labelAAAARecords": "records AAAA",
-                "labelARecords": "Un record",
+                "headlineMailingNotEnabled": "L’envoi d’e-mails n’est pas activé",
+                "labelAAAARecords": "Enregistrements AAAA",
+                "labelARecords": "Enregistrements A",
                 "labelCnameRecord": "Enregistrement CNAME",
-                "labelOwnershipRecord": "Dossier de propriété",
-                "sectionDisableMailing": "Désactiver le mailing",
-                "sectionMailing": "Envoi",
+                "labelOwnershipRecord": "Enregistrement de vérification de propriété",
+                "sectionDisableMailing": "Désactiver l’envoi d’e-mails",
+                "sectionMailing": "Envoi d’e-mails",
                 "sectionOwnership": "Propriété",
-                "sectionRedirect": "Rediriger",
+                "sectionRedirect": "Redirection",
                 "sectionRemoveDomain": "Supprimer le domaine",
                 "sectionRemoveRedirect": "Supprimer la redirection",
                 "sectionRouting": "Routage",
-                "statusAssignedTo": "Assigné au canal de vente : | Assigné aux canaux de vente :",
-                "statusNotAssigned": "Non assigné",
-                "statusRedirectTo": "Redirections vers :",
+                "statusAssignedTo": "Affecté au canal de vente : | Affecté aux canaux de vente :",
+                "statusNotAssigned": "Non affecté",
+                "statusRedirectTo": "Redirige vers :",
                 "successDeleteDomain": "Le domaine a été supprimé avec succès.",
                 "successDeleteRedirect": "La redirection a été supprimée avec succès.",
-                "successDisableMailing": "L'envoi a été désactivé avec succès.",
-                "successEnableMailing": "L'envoi a été activé avec succès.",
+                "successDisableMailing": "L’envoi d’e-mails a été désactivé.",
+                "successEnableMailing": "L’envoi d’e-mails a été activé.",
                 "successSaveRedirect": "La redirection a été configurée avec succès.",
                 "tabConfiguration": "Configuration",
-                "tabMailing": "Envoi",
-                "tabRedirect": "Rediriger",
+                "tabMailing": "Envoi d’e-mails",
+                "tabRedirect": "Redirection",
                 "tooltipCheckDnsSettings": "Vérifiez vos paramètres DNS",
                 "tooltipOwnershipNotVerified": "Propriété du domaine non vérifiée",
                 "tooltipOwnershipVerified": "Propriété du domaine vérifiée",
-                "tooltipRemoveDomainDisabled": "Ce domaine ne peut pas être supprimé car il est attribué à un canal de vente, utilisé pour le mailing ou une cible de redirection."
+                "tooltipRemoveDomainDisabled": "Ce domaine ne peut pas être supprimé, car il est affecté à un canal de vente, utilisé pour l’envoi d’e-mails ou défini comme cible d’une redirection."
             },
             "sw-rufus-settings-domains-connect-modal": {
                 "buttonBack": "Retour",
@@ -476,13 +476,13 @@
                 "labelDomain": "Domaine",
                 "placeholderDomain": "Saisissez un domaine...",
                 "textDocumentation": "Vous trouverez dans notre documentation des informations détaillées et des instructions qui vous aideront à connecter votre domaine.",
-                "textError": "Erreur lors de la vérification de votre domaine. Veuillez-vous assurer que les paramètres de votre fournisseur d'accès sont corrects.",
+                "textError": "Erreur lors de la vérification de votre domaine. Vérifiez que les paramètres définis chez votre fournisseur de domaine sont corrects.",
                 "textSetupProvider": "Pour connecter votre domaine, utilisez les enregistrements ci-dessous pour mettre à jour les paramètres DNS de votre fournisseur de domaine.",
                 "textSuccess": "Vous pouvez dès à présent utiliser votre domaine dans vos canaux de vente.",
                 "textVerifyingDomain": "Vérification de votre domaine...",
                 "titleConnectDomains": "Connectez votre domaine",
-                "titleSetupProvider": "Configurez votre fournisseur de domaine",
-                "titleSuccess": "Vérification du domaine terminée",
+                "titleSetupProvider": "Configurer les DNS chez votre fournisseur de domaine",
+                "titleSuccess": "Domaine vérifié",
                 "urlDocumentationLink": "https://docs.shopware.com/en/shopware-6-en/saas/domains"
             },
             "sw-rufus-settings-domains-dns-records": {
@@ -491,7 +491,7 @@
                 "couldNotCopyToClipboard": "Impossible de copier dans le presse-papiers",
                 "name": "Nom",
                 "ttl": "TTL",
-                "type": "Tapez",
+                "type": "Type",
                 "value": "Valeur"
             },
             "sw-rufus-settings-domains-mailing-modal": {
@@ -509,26 +509,26 @@
                 "actions": {
                     "learnMore": "En savoir plus",
                     "learnMoreUrl": "https://docs.shopware.com/en/shopware-6-en/saas/extensions#incompatible-apps",
-                    "remindMeLater": "Rappelle-moi plus tard",
+                    "remindMeLater": "Me le rappeler plus tard",
                     "showExtensions": "Afficher les extensions"
                 },
-                "message": "Au moins une de vos extensions actives n'est pas encore marquée comme compatible avec la prochaine version {nextMajorVersion}de Shopware. Veuillez contacter le partenaire d'extension ou rechercher d'autres solutions. <a href='{learnMoreUrl}' target='_blank'>{learnMore}</a>",
+                "message": "Au moins une de vos extensions actives n’est pas encore déclarée compatible avec la prochaine version {nextMajorVersion} de Shopware. Contactez l’éditeur de l’extension ou recherchez une autre solution. <a href='{learnMoreUrl}' target='_blank'>{learnMore}</a>",
                 "title": "Extensions incompatibles détectées"
             },
             "planLimitExceeded": {
-                "action": "Mettre à niveau mon projet",
+                "action": "Passer à une formule supérieure",
                 "description": {
-                    "additionalSalesChannelTypes": "L'ajout de types de canaux de vente n'est pas autorisé pour ce projet. Veuillez mettre à niveau votre projet, afin de pouvoir utiliser d'autres types de canaux de vente.",
-                    "cmsExtensions": "Les extensions CMS ne sont pas incluses dans votre projet actuel. Veuillez mettre à niveau votre projet, afin de pouvoir utiliser les extensions CMS.",
-                    "countries": "La limite à un seul pays a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de pays. | La limite maximale de {limit} pays a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de pays.",
-                    "currencies": "La limite à une seule devise a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de devises. | La limite maximale de {limit} devises a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de devises.",
-                    "customDomains": "La limite à un seul Domaine personnalisé a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de Domaines personnalisés. | La limite maximale de {limit} Domaines personnalisés a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de Domaines personnalisés.",
-                    "customProducts": "Les Produits personnalisés ne sont pas inclus dans votre projet actuel. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de Produits personnalisés.",
-                    "publisher": "Le plugin Publisher n'est pas inclus dans votre forfait actuel. Veuillez mettre à jour votre plan pour pouvoir utiliser ce plugin.",
-                    "salesChannels": "La limite à un seul canal actif de vente a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de canaux de vente. | La limite maximale de {limit} canaux de vente a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre de canaux de vente.",
-                    "users": "La limite à un seul utilisateur a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre d'utilisateurs. | La limite maximale de {limit} utilisateurs a été atteinte. Veuillez mettre à niveau votre projet, afin de pouvoir augmenter le nombre d'utilisateurs."
+                    "additionalSalesChannelTypes": "Votre formule actuelle inclut uniquement les canaux de vente de type Storefront. Passez à une formule supérieure pour utiliser d’autres types de canaux de vente.",
+                    "cmsExtensions": "Les extensions CMS ne sont pas incluses dans votre formule actuelle. Passez à une formule supérieure pour pouvoir les utiliser.",
+                    "countries": "Le nombre maximal de pays a été dépassé. Votre formule autorise un seul pays configurable. Passez à une formule supérieure pour configurer davantage de pays. | Le nombre maximal de pays a été dépassé. Votre formule autorise jusqu’à {limit} pays configurables. Passez à une formule supérieure pour configurer davantage de pays.",
+                    "currencies": "Le nombre maximal de devises a été dépassé. Votre formule autorise une seule devise. Passez à une formule supérieure pour utiliser davantage de devises. | Le nombre maximal de devises a été dépassé. Votre formule autorise jusqu’à {limit} devises. Passez à une formule supérieure pour utiliser davantage de devises.",
+                    "customDomains": "Le nombre maximal de domaines personnalisés a été dépassé. Votre formule autorise un seul domaine personnalisé. Passez à une formule supérieure pour en connecter davantage. | Le nombre maximal de domaines personnalisés a été dépassé. Votre formule autorise jusqu’à {limit} domaines personnalisés. Passez à une formule supérieure pour en connecter davantage.",
+                    "customProducts": "Custom Products n’est pas inclus dans votre formule actuelle. Passez à une formule supérieure pour pouvoir utiliser cette extension.",
+                    "publisher": "Le plugin Publisher n’est pas inclus dans votre formule actuelle. Passez à une formule supérieure pour pouvoir l’utiliser.",
+                    "salesChannels": "Le nombre maximal de canaux de vente a été dépassé. Votre formule autorise un seul canal de vente actif. Passez à une formule supérieure pour créer davantage de canaux de vente. | Le nombre maximal de canaux de vente a été dépassé. Votre formule autorise jusqu’à {limit} canaux de vente actifs. Passez à une formule supérieure pour en créer davantage.",
+                    "users": "Le nombre maximal d’utilisateurs a été dépassé. Votre formule autorise un seul utilisateur à la fois. Passez à une formule supérieure pour créer davantage d’utilisateurs. | Le nombre maximal d’utilisateurs a été dépassé. Votre formule autorise jusqu’à {limit} utilisateurs simultanés. Passez à une formule supérieure pour créer davantage d’utilisateurs."
                 },
-                "title": "La limite de votre projet actuel a été atteinte."
+                "title": "Limite de votre formule atteinte"
             }
         },
         "saas-errors": {
@@ -540,23 +540,23 @@
                 "message": "Une erreur inattendue s'est produite"
             },
             "SAAS_ACCOUNT": {
-                "message": "Vous ne disposez pas des droits requis Un administrateur de la boutique peut les attribuer.",
-                "title": "Droits inexistants"
+                "message": "Vous ne disposez pas des autorisations nécessaires. L’administrateur de votre boutique peut vous les accorder dans la gestion des boutiques du compte Shopware.",
+                "title": "Autorisations manquantes"
             },
             "SAAS_BOOKING_NOT_ALLOWED__CANCELLATION_DEPOSITED": {
-                "message": "Votre boutique ayant été annulée, vous ne pouvez plus effectuer de réservations.",
-                "title": "Réservation impossible"
+                "message": "Votre abonnement ayant été résilié, vous ne pouvez plus souscrire à de nouvelles offres.",
+                "title": "Souscription impossible"
             },
             "SAAS_COMPANY__ALREADY_ASSIGNED": {
                 "message": "La société sélectionnée est déjà associée à la boutique.",
                 "title": "Échec de l'enregistrement"
             },
             "SAAS_COMPANY__MISSING": {
-                "labelLink": "Attribuer une entreprise",
-                "message": "L'entreprise requise est manquante."
+                "labelLink": "Associer une entreprise",
+                "message": "Une entreprise doit être associée à la boutique."
             },
             "SAAS_FRAMEWORK__ACTION_REQUIRES_PLAN": {
-                "message": "Vous devez réserver un plan pour continuer."
+                "message": "Vous devez souscrire à une formule pour continuer."
             },
             "SAAS_FRAMEWORK__MANIFEST_NOT_FOUND_IN_ZIP": {
                 "message": "Aucun « manifest.xml » n'a pu être trouvé dans le fichier zip de l'application."
@@ -572,75 +572,75 @@
             },
             "SAAS_PAYMENT__HEIDELPAY_CHARGING_FAILED": {
                 "message": "Impossible de débiter le compte PayPal. Vérifiez votre compte PayPal connecté et réessayez.",
-                "title": "Echec du chargement"
+                "title": "Échec du prélèvement"
             },
             "SAAS_PAYMENT__HEIDELPAY_REDIRECT_TO_PAYPAL_FAILED": {
-                "message": "Le transfert vers PayPal a échoué Veuillez réessayer.",
-                "title": "Le transfert a échoué"
+                "message": "La redirection vers PayPal a échoué. Veuillez réessayer.",
+                "title": "Échec de la redirection"
             },
             "SAAS_PAYMENT__PAYMENT_MUST_BE_PAYPAL": {
                 "message": "PayPal doit être défini comme mode de paiement par défaut de la société.",
                 "title": "Intégration PayPal manquante"
             },
             "SAAS_PLAN__CONFLICTING_FEATURES": {
-                "message": "La souscription à ce projet a échoué car les fonctionnalités utilisées actuellement ne sont pas compatibles."
+                "message": "La souscription à cette formule a échoué, car vous utilisez encore des fonctionnalités qui ne sont pas disponibles dans la nouvelle formule."
             },
             "SAAS_PLAN__DOWNGRADE_CURRENTLY_NOT_PERMITTED": {
-                "message": "Vous ne pourrez changer de projet qu'au delà de 28 jours à compter de la dernière souscription.",
+                "message": "Vous ne pouvez passer à la formule sélectionnée que 28 jours après la dernière souscription.",
                 "title": "Souscription prématurée"
             },
             "SAAS_PLAN__PLAN_ALREADY_BOOKED": {
-                "message": "Vous avez déjà souscrit au projet sélectionné pour cette boutique.",
-                "title": "Projet déjà souscrit"
+                "message": "Vous avez déjà souscrit à cette formule pour la boutique.",
+                "title": "Formule déjà souscrite"
             },
             "SAAS_PLAN__PLAN_CANCELLATION_ALREADY_DEPOSITED": {
-                "message": "L'annulation de votre plan a déjà été déposée.",
-                "title": "Annulation déjà déposée"
+                "message": "La demande de résiliation de votre abonnement a déjà été enregistrée.",
+                "title": "Demande de résiliation déjà enregistrée"
             },
             "SAAS_PLAN__PLAN_CANCELLATION_ALREADY_PROCESSED": {
-                "message": "L'annulation de votre plan a déjà été traitée.",
-                "title": "Annulation déjà traitée"
+                "message": "La résiliation de votre abonnement a déjà été traitée.",
+                "title": "Résiliation déjà traitée"
             },
             "SAAS_PLAN__PLAN_CANCELLATION_ALREADY_REVOKED": {
-                "message": "L'annulation de votre plan a déjà été révoquée.",
-                "title": "Annulation déjà révoquée"
+                "message": "La résiliation de votre abonnement a déjà été annulée.",
+                "title": "Résiliation déjà annulée"
             },
             "SAAS_PLAN__SHOP_HAS_WRONG_STATE": {
-                "message": "Le statut actuel de votre boutique ne permet pas la souscription à un projet."
+                "message": "L’état actuel de votre boutique ne permet pas de souscrire à une formule."
             },
             "SAAS_REQUEST__INVALID_CONTENT": {
                 "message": "Le formulaire doit être correctement rempli.",
                 "title": "Entrées non valides"
             },
             "SAAS_SBP__NOT_AVAILABLE": {
-                "message": "Le Sbp n'est pas accessible.",
-                "title": "Échec de la connexion"
+                "message": "Le service des comptes Shopware est actuellement indisponible. Veuillez réessayer plus tard.",
+                "title": "Connexion refusée"
             },
             "SAAS_SHOP_CHANGE_STATE__NOT_PERMITTED": {
-                "message": "Votre boutique ne peut pas basculer dans le mode demandé. Le statut a-t-il déjà été changé ?"
+                "message": "Votre boutique ne peut pas passer à l’état demandé pour le moment. Son état a peut-être déjà été modifié."
             },
             "SAAS_SHOP_GOING_LIVE__GENERAL": {
                 "message": "Échec de l'ouverture de votre boutique",
-                "title": "Échoué"
+                "title": "Échec"
             },
             "SAAS_SHOP_GOING_LIVE__NO_ACTIVE_SALES_CHANNEL_EXISTS": {
                 "message": "Vous avez besoin d'un canal de vente actif pour pouvoir ouvrir votre boutique."
             },
             "SAAS_SHOP_MEMBERSHIP__FORBIDDEN": {
-                "message": "Cette action est interdite.",
+                "message": "Vous n’êtes pas autorisé à effectuer cette action.",
                 "title": "Interdit"
             },
             "SAAS_SHOP_MEMBERSHIP__MEMBERSHIP_ALREADY_EXISTS": {
-                "message": "Cet utilisateur est déjà inscrit dans votre boutique."
+                "message": "Cet utilisateur est déjà membre de la boutique."
             },
             "SAAS_SHOP_MEMBERSHIP__NOT_A_SHOP_MEMBER": {
-                "message": "Cet utilisateur n'est pas inscrit dans votre boutique."
+                "message": "Cet utilisateur n’est pas membre de cette boutique."
             },
             "SAAS_SHOP_MEMBERSHIP__SHOP_OWNER_CANNOT_BE_REMOVED": {
-                "message": "Le propriétaire de la boutique ne peut pas être supprimé."
+                "message": "Le propriétaire ne peut pas être retiré de la boutique."
             },
             "SAAS_SHOP_STATE__CONSTRUCTION_REQUIRED": {
-                "message": "Vous pouvez réaliser cette action uniquement si votre boutique n'est pas encore passée en mode actif."
+                "message": "Cette action n’est possible que si votre boutique n’a pas encore été mise en ligne."
             },
             "SAAS_SHOP__HAS_PAYED_FEATURES": {
                 "message": "Vous ne pouvez pas réaliser cette action car vous avez déjà effectué des transactions qui vous engagent financièrement."
@@ -657,7 +657,7 @@
     },
     "sw-theme-manager": {
         "general": {
-            "lockedToolTip": "Il s'agit d'un thème principal. Vous pouvez le modifier mais pas le supprimer. Seuls les doublons de ce thème peuvent être supprimés."
+            "lockedToolTip": "Il s’agit d’un thème de base. Vous pouvez le modifier, mais pas le supprimer. Seules les copies de ce thème peuvent être supprimées."
         }
     }
 }

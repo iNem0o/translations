@@ -3,29 +3,29 @@
         "deactivation": {
             "affectedSalesChannels": "Canaux de vente concernés : {channelList}. Ils restent dans la liste de vos canaux de vente et ne sont plus gérés par cette extension.",
             "description": "Les canaux de vente et leur configuration réseau sont conservés, mais vous ne pouvez pas gérer leurs paramètres réseau tant que l'extension est inactive. Rien n'est supprimé et la réactivation rétablit la gestion complète.",
-            "title": "Désactiver les achats sociaux"
+            "title": "Désactiver Social Shopping"
         },
         "extension": {
             "sw-customer": {
                 "filter": {
                     "referralCode": {
-                        "label": "Renvoi",
-                        "placeholder": "Sélectionnez une référence"
+                        "label": "Provenance",
+                        "placeholder": "Sélectionnez une provenance"
                     }
                 },
                 "list": {
-                    "columnReferral": "Renvoi"
+                    "columnReferral": "Provenance"
                 }
             },
             "sw-order": {
                 "filter": {
                     "referralCode": {
-                        "label": "Renvoi",
-                        "placeholder": "Sélectionnez une référence"
+                        "label": "Provenance",
+                        "placeholder": "Sélectionnez une provenance"
                     }
                 },
                 "list": {
-                    "columnReferral": "Renvoi"
+                    "columnReferral": "Provenance"
                 }
             },
             "sw-sales-channel": {
@@ -41,16 +41,16 @@
                 "cardTitle": "Connexion Facebook",
                 "dataFeedLabel": "Flux de données",
                 "introduction": {
-                    "description": "Pour afficher les produits sur une page Business Instagram, vous devez d'abord créer un compte Business Instagram. Tout le reste est expliqué dans le guide étape par étape ci-dessous.",
+                    "description": "Pour afficher des produits sur une page professionnelle Instagram, vous devez d’abord créer un compte professionnel Instagram. La suite de la procédure est expliquée dans le guide ci-dessous.",
                     "title": "Procédure : Configuration et connexion"
                 },
-                "stepByStep": "<li>Créez un compte sur <a href=\"https://facebook.com\">Facebook</a></li><li>Créez un compte professionnel sur <a href=\"https://business.facebook.com\">business.facebook.com</a></li><li>Accédez au gestionnaire de catalogue</li><li>Ajoutez un nouveau catalogue pour votre boutique</li><li>Configuration du catalogue : Sélectionner le produit dans les informations pour le flux de données</li><li>Basculer vers la source de données</li><li>Ajouter des produits</li><li>Sélectionner le flux de données</li><li>Configurer le flux de données. Copiez et collez l'URL du flux de données (ci-dessous)</li>"
+                "stepByStep": "<li>Créez un compte sur <a href=\"https://facebook.com\">Facebook</a></li><li>Créez un compte professionnel sur <a href=\"https://business.facebook.com\">business.facebook.com</a></li><li>Accédez au gestionnaire de catalogue</li><li>Ajoutez un nouveau catalogue pour votre boutique</li><li>Configurez le catalogue : sélectionnez les informations produit pour le flux de données</li><li>Accédez à la source de données</li><li>Ajoutez des produits</li><li>Sélectionnez un flux de données</li><li>Configurez le flux de données. Copiez et collez l’URL du flux de données (ci-dessous)</li>"
             },
             "google-shopping": {
                 "cardTitle": "Connexion Google",
                 "dataFeedLabel": "Flux de données",
                 "introduction": {
-                    "description": "Ce canal de vente génère un flux XML que vous pouvez utiliser sur Google pour synchroniser automatiquement les produits dans votre catalogue. Pour ce faire, vous devez déposer l'URL du flux sur Google et définir la fréquence à laquelle Google doit télécharger le flux. Tout le reste est expliqué dans le guide étape par étape ci-dessous",
+                    "description": "Ce canal de vente génère un flux XML que vous pouvez utiliser sur Google pour synchroniser automatiquement les produits dans votre catalogue. Pour cela, renseignez l’URL du flux sur Google et définissez la fréquence à laquelle Google doit le télécharger. La suite de la procédure est expliquée dans le guide ci-dessous.",
                     "title": "Procédure : Configuration et connexion"
                 },
                 "stepByStep": "<li>Ouvrez le <a href=\"https://merchants.google.com\">Google Merchant Center</a></li><li>Créez un nouveau flux dans Produits > Flux</li><li>Choisissez un pays et une langue</li><li>Nommez votre flux et choisissez « extractions planifiées »</li><li>Nommez votre fichier de flux et collez l'URL d'exportation (ci-dessous)</li><li>Après cela, ouvrez le flux et cliquez sur « Récupérer maintenant »</li>"
@@ -59,10 +59,10 @@
                 "cardTitle": "Connexion Instagram",
                 "dataFeedLabel": "Flux de données",
                 "introduction": {
-                    "description": "Afin d'afficher les produits sur une page d'affaires facebook, vous devrez d'abord établir un compte d'affaires facebook. Tout le reste est expliqué dans le guide étape par étape ci-dessous.",
+                    "description": "Pour afficher des produits sur une page professionnelle Facebook, vous devez d’abord créer un compte professionnel Facebook. La suite de la procédure est expliquée dans le guide ci-dessous.",
                     "title": "Procédure : Configuration et connexion"
                 },
-                "stepByStep": "<li>Créer un compte professionnel sur <a href=\"https://business.facebook.com\">business.facebook.com</a></li><li>Accédez au gestionnaire de catalogue</li><li>Ajouter un nouveau catalogue pour votre boutique</li><li>Configuration du catalogue : Sélectionner le produit dans les informations pour le flux de données</li><li>Basculer vers la source de données</li><li>Ajouter des produits</li><li>Sélectionner le flux de données</li><li>Configurer le flux de données. Copiez et collez l'URL du flux de données (ci-dessous)</li><li>Si nécessaire, créez un compte Instagram</a> <a href=\"https://instagram.com\"></li><li>Ouvrez votre Paramètres Instagram et cliquez sur « Basculer vers le profil professionnel » et sélectionnez « Business »</li><li>Suivez les instructions pour vous connecter aux canaux de vente facebook</li>\n"
+                "stepByStep": "<li>Créez un compte professionnel sur <a href=\"https://business.facebook.com\">business.facebook.com</a></li><li>Accédez au gestionnaire de catalogue</li><li>Ajoutez un nouveau catalogue pour votre boutique</li><li>Configurez le catalogue : sélectionnez les informations produit pour le flux de données</li><li>Accédez à la source de données</li><li>Ajoutez des produits</li><li>Sélectionnez un flux de données</li><li>Configurez le flux de données. Copiez et collez l’URL du flux de données (ci-dessous)</li><li>Si nécessaire, créez un compte <a href=\"https://instagram.com\">Instagram</a></li><li>Ouvrez les paramètres Instagram, cliquez sur « Passer à un compte professionnel », puis sélectionnez « Business »</li><li>Suivez les instructions pour connecter vos canaux de vente Facebook</li>\n\n"
             },
             "pinterest": {
                 "cardTitle": "Connexion Pinterest",
@@ -71,7 +71,7 @@
                     "description": "Ce canal de vente génère des métadonnées, qui vous permettent d'afficher vos produits sous forme d'épingle sur Pinterest. Vous trouverez plus d'informations sur ce sujet dans le guide étape par étape ci-dessous.",
                     "title": "Procédure : Configuration et connexion"
                 },
-                "stepByStep": "<li>Cliquez sur « Valider sur Pinterest »</li><li>Connectez-vous ou créez un compte sur <a href=\"https://pinterest.com\">Pinterest</a></li><li>Entrez une URL de produit depuis la vitrine et cliquez sur « Valider »</li>"
+                "stepByStep": "<li>Cliquez sur « Valider sur Pinterest »</li><li>Connectez-vous ou créez un compte sur <a href=\"https://pinterest.com\">Pinterest</a></li><li>Saisissez l’URL d’un produit de la boutique en ligne, puis cliquez sur « Valider »</li>"
             },
             "stepByStepTitle": "Étape par étape"
         },
@@ -98,14 +98,14 @@
                 },
                 "storefront": "Storefront",
                 "storefrontDomain": "Domaine Storefront",
-                "storefrontDomainCurrency": "Devise vitrine",
+                "storefrontDomainCurrency": "Devise de la boutique en ligne",
                 "tabErrors": "Produits non publiés",
                 "tabIntegration": "Intégration",
                 "template": {
                     "buttonPreviewLabel": "Générer un aperçu",
-                    "buttonResetLabel": "Réinitialisation du modèle",
+                    "buttonResetLabel": "Réinitialiser le modèle",
                     "buttonTestLabel": "Tester le modèle",
-                    "inputBodyLabel": "Description produit",
+                    "inputBodyLabel": "Ligne de produit",
                     "inputFooterLabel": "Pied de page",
                     "inputHeaderLabel": "En-tête",
                     "tabTemplate": "Modèle"
@@ -120,7 +120,7 @@
                 "googleProductCategoryLinkLabel": "Page d'assistance pour les catégories de produits google",
                 "googleProductDefaultCategory": "ID de catégorie de produits Google par défaut",
                 "helpTextGoogleProductDefaultCategory": "Facebook utilise l'identifiant de catégorie de produits Google pour catégoriser ses produits. Saisissez la catégorie de produits Google à utiliser si aucune catégorie de produits Google n'a été définie pour cette catégorie de produits.",
-                "includeVariants": "Importer des variantes en tant que produits dédiés",
+                "includeVariants": "Importer les variantes en tant que produits distincts",
                 "interval": "Intervalle",
                 "manufacturer": "shopware AG",
                 "name": "Facebook",
@@ -133,7 +133,7 @@
                 "googleProductCategoryLinkLabel": "Page d'assistance pour les catégories de produits google",
                 "googleProductDefaultCategory": "ID de catégorie de produits Google par défaut",
                 "helpTextGoogleProductDefaultCategory": "Google utilise l'identifiant de catégorie de produits Google pour catégoriser ses produits. Saisissez la catégorie de produits Google à utiliser si aucune catégorie de produits Google n'a été définie pour cette catégorie de produits.",
-                "includeVariants": "Importer des variantes en tant que produits dédiés",
+                "includeVariants": "Importer les variantes en tant que produits distincts",
                 "interval": "Intervalle",
                 "manufacturer": "shopware AG",
                 "name": "Google Shopping",
@@ -147,7 +147,7 @@
                 "googleProductCategoryLinkLabel": "Page d'assistance pour les catégories de produits google",
                 "googleProductDefaultCategory": "ID de catégorie de produits Google par défaut",
                 "helpTextGoogleProductDefaultCategory": "Instagram utilise l'identifiant de catégorie de produits Google pour catégoriser ses produits. Saisissez la catégorie de produits Google à utiliser si aucune catégorie de produits Google n'a été définie pour cette catégorie de produits.",
-                "includeVariants": "Importer des variantes en tant que produits dédiés",
+                "includeVariants": "Importer les variantes en tant que produits distincts",
                 "interval": "Intervalle",
                 "manufacturer": "shopware AG",
                 "name": "Instagram",
@@ -164,11 +164,11 @@
             }
         },
         "salesChannels": {
-            "andMore": "et {count} plus"
+            "andMore": "et {count} autres"
         },
         "uninstall": {
-            "remainingSalesChannelsHint": "Les canaux de vente du Social Shopping ({channelList}) et leur configuration réseau sont conservés. Ils restent inchangés dans la liste de vos canaux de vente, mais vous ne pouvez pas gérer leurs paramètres réseau pendant la désinstallation de l'extension. Réinstallez-le pour les gérer à nouveau.",
-            "salesChannelsBlockDataRemovalHint": "Les données de l'application ne peuvent pas être supprimées tant que les canaux de vente Social Shopping ({channelList}) existent. La suppression de la configuration réseau les laisserait derrière eux en tant que canaux de vente d'un type qui n'est plus fourni par aucune extension. Supprimez d'abord ces canaux de vente ou désinstallez-les sans supprimer les données de l'application."
+            "remainingSalesChannelsHint": "Les canaux de vente Social Shopping ({channelList}) et leur configuration réseau sont conservés. Ils restent inchangés dans la liste de vos canaux de vente, mais vous ne pouvez pas gérer leurs paramètres réseau tant que l’extension est désinstallée. Réinstallez-la pour les gérer à nouveau.",
+            "salesChannelsBlockDataRemovalHint": "Les données de l’application ne peuvent pas être supprimées tant que les canaux de vente Social Shopping ({channelList}) existent. Supprimer la configuration réseau laisserait ces canaux de vente avec un type qui n’est plus fourni par aucune extension. Supprimez d’abord ces canaux de vente ou désinstallez l’extension sans supprimer ses données."
         },
         "validation": {
             "buttonStartValidation": "Valider les produits",
@@ -176,15 +176,15 @@
                 "errors": "Erreurs",
                 "product": "Produit"
             },
-            "google-product-category-missing": "Ce produit est associé à une catégorie sans catégorie de produit google",
-            "noErrorsFound": "Tous les produits ont été validés sans erreur sur {validationDate}",
+            "google-product-category-missing": "Ce produit est associé à une catégorie pour laquelle aucune catégorie de produits Google n’est définie",
+            "noErrorsFound": "Tous les produits ont été validés sans erreur le {validationDate}",
             "notValidatedYet": "Les produits n'ont pas encore été validés. Veuillez commencer la validation pour voir si tous les produits sont valides.",
             "product-image": {
                 "no-image": "Ce produit a besoin d'une image"
             },
             "titleValidation": "Produits non publiés",
             "validationRunning": "La validation est en cours d'exécution. Le journal se met à jour automatiquement. Veuillez attendre la fin de la validation.",
-            "validationShowedErrors": "La dernière validation a entraîné des erreurs. Veuillez vérifier et corriger les erreurs ci-dessous et redémarrer la validation. Dernière validation : {validationDate}"
+            "validationShowedErrors": "Des erreurs ont été détectées lors de la dernière validation. Corrigez les erreurs ci-dessous, puis relancez la validation. Dernière validation : {validationDate}"
         }
     }
 }

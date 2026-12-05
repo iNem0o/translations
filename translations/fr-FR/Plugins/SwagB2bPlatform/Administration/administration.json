@@ -3,11 +3,11 @@
         "customer": {
             "detail": {
                 "easymode": {
-                    "helpText": "Le mode facile a permis une gestion moins complexe. Cela signifie qu'il n'est plus nécessaire de maintenir les rôles, les budgets et les contingents ! Pour activer ce mode, l'utilisateur ne doit avoir créé aucun rôle.",
-                    "isActive": "Le mode facile est actif",
-                    "isNotActive": "Le mode facile n'est pas actif",
-                    "label": "Activer le mode facile",
-                    "title": "Mode facile"
+                    "helpText": "Le mode simplifié propose une interface de gestion de la boutique plus simple. Il n’est alors plus nécessaire de gérer les rôles, les budgets et les restrictions. Pour activer ce mode, l’utilisateur ne doit avoir créé aucun rôle.",
+                    "isActive": "Le mode simplifié est actif",
+                    "isNotActive": "Le mode simplifié est inactif",
+                    "label": "Activer le mode simplifié",
+                    "title": "Mode simplifié"
                 }
             }
         },
@@ -19,7 +19,7 @@
         },
         "order": {
             "detail": {
-                "deliveryDateLabel": "Date de livraison",
+                "deliveryDateLabel": "Date de livraison souhaitée",
                 "orderReferenceLabel": "Numéro de référence de commande"
             }
         }
@@ -32,11 +32,11 @@
                 "labelDiscount": "Remise",
                 "labelEmail": "Adresse e-mail",
                 "labelExpirationDate": "Date d'expiration",
-                "labelExpirationTime": "Temps d'expiration",
+                "labelExpirationTime": "Heure d’expiration",
                 "labelPositions": "Articles",
-                "labelState": "Etat",
-                "labelTotal": "Prix d'origine (net)",
-                "labelTotalDiscount": "Prix d'escompte (net)",
+                "labelState": "Statut",
+                "labelTotal": "Prix d’origine HT",
+                "labelTotalDiscount": "Prix remisé HT",
                 "labelUpdated": "Date de modification",
                 "titleCompany": "Société",
                 "titleDetails": "Détails"
@@ -47,11 +47,11 @@
                 "addProductPlaceholder": "Rechercher...",
                 "columnDiscountPriceNet": "Demande",
                 "columnName": "Produit",
-                "columnNewOffer": "Nouvelle offre",
+                "columnNewOffer": "Nouveau devis",
                 "columnPriceNet": "Originale",
                 "columnQuantity": "Quantité",
-                "columnReferenceNumber": "Numéro de produit",
-                "columnTotalNet": "Total (net)",
+                "columnReferenceNumber": "Référence produit",
+                "columnTotalNet": "Total HT",
                 "contextMenuRemove": "Supprimer l'élément",
                 "discountLabel": "Remise supplémentaire",
                 "labelComment": "Commentaire",
@@ -63,52 +63,52 @@
                 "placeholderComment": "Commentaire",
                 "summaryDate": "Date",
                 "summaryTaxes": "TVA",
-                "summaryTotalAmountNet": "Total hors TVA",
+                "summaryTotalAmountNet": "Total HT",
                 "summaryTotalDiscount": "Remise totale",
-                "summaryTotalWithTax": "Total TVA comprise"
+                "summaryTotalWithTax": "Total TTC"
             },
             "history": {
                 "authorAdmin": "Propriétaire du magasin",
                 "labelComment": "Commentaire",
-                "labelDiscountAmountNet": "- Montant de l'escompte (net) :",
+                "labelDiscountAmountNet": "- Montant de la remise HT :",
                 "labelExpirationDate": "Date d'expiration :",
                 "labelQuantity": "- Quantité :",
                 "messagePlaceholder": "Message",
                 "new": "Nouvelle valeur :",
-                "placeholder": "Il n'y a pas encore d'histoire.",
+                "placeholder": "Aucun historique pour le moment.",
                 "previous": "Valeur précédente :",
                 "product": "Produit :",
                 "productReference": "Numéro de référence :",
                 "titleAddedPositions": "Articles ajoutés",
-                "titleChangedItemPrice": "Le prix d'un article modifié",
+                "titleChangedItemPrice": "Le prix d’un article a été modifié",
                 "titleDiscount": "Remise modifiée",
                 "titleDiscountAdded": "Remise ajoutée",
-                "titleItemComment": "Le commentaire de l'élément a été modifié",
+                "titleItemComment": "Le commentaire de l’article a été modifié",
                 "titleRemovedPositions": "Articles supprimés",
                 "titleStatus": "Statut modifié",
-                "titleUpdated": "Offre mise à jour",
+                "titleUpdated": "Devis mis à jour",
                 "titleUpdatedPositions": "Articles mis à jour"
             },
             "noComments": "Aucun commentaire disponible",
-            "offerPlaceholder": "Les détails de l'offre n'ont pas pu être chargés.",
-            "title": "Offre",
+            "offerPlaceholder": "Les détails du devis n’ont pas pu être chargés.",
+            "title": "Devis",
             "titleActivity": "Activité",
             "titleBase": "Détails",
             "titlePositions": "Articles"
         },
         "general": {
-            "buttonAcceptOffer": "Accepter offre",
+            "buttonAcceptOffer": "Accepter le devis",
             "buttonCancel": "Annuler",
-            "buttonDeclineOffer": "Refuser offre",
+            "buttonDeclineOffer": "Refuser le devis",
             "buttonDelete": "Supprimer",
-            "buttonMakeNewOffer": "Faire une nouvelle offre",
+            "buttonMakeNewOffer": "Créer un nouveau devis",
             "buttonReply": "Répondre",
             "buttonSave": "Enregistrer",
             "buttonSendMessage": "Envoyer",
-            "buttonSendNewOffer": "Envoyer une nouvelle offre",
-            "buttonViewDebtor": "Voir le débiteur",
-            "description": "Offres spécifiques au client",
-            "label": "Offres",
+            "buttonSendNewOffer": "Envoyer un nouveau devis",
+            "buttonViewDebtor": "Voir l’administrateur de l’entreprise",
+            "description": "Devis personnalisés par client",
+            "label": "Devis",
             "offer_status_accepted_admin": "Envoyé par le propriétaire du magasin",
             "offer_status_accepted_both": "Accepté par les deux",
             "offer_status_accepted_user": "Envoyé par l'utilisateur",
@@ -116,40 +116,40 @@
             "offer_status_declined_admin": "Refusé par le propriétaire du magasin",
             "offer_status_declined_user": "Refusé par l'utilisateur",
             "offer_status_expired": "Expiré",
-            "offer_status_open": "Ouvrir",
-            "title": "Offres"
+            "offer_status_open": "Ouvert",
+            "title": "Devis"
         },
         "list": {
             "columnCreated": "Date de création",
-            "columnDebtor": "Débiteur",
+            "columnDebtor": "Administrateur de l’entreprise",
             "columnDebtorCompany": "Société",
             "columnExpires": "Date d'expiration",
             "columnId": "Id",
             "columnListAmountNet": "Prix d'origine",
-            "columnListDiscountAmountNet": "Prix de réduction",
+            "columnListDiscountAmountNet": "Prix remisé",
             "columnPositions": "Articles",
-            "columnState": "Etat",
+            "columnState": "Statut",
             "columnTotalDiscount": "Remise",
             "columnUpdated": "Date de modification",
-            "contextMenuDebtor": "Voir le débiteur",
+            "contextMenuDebtor": "Voir l’administrateur de l’entreprise",
             "contextMenuDelete": "Supprimer",
-            "contextMenuDetail": "Voir l'offre",
-            "messageEmpty": "Actuellement, il n'y a pas d'offres.",
-            "title": "Offres"
+            "contextMenuDetail": "Voir le devis",
+            "messageEmpty": "Aucun devis pour le moment.",
+            "title": "Devis"
         },
         "modal": {
-            "textBulkDeleteConfirm": "Êtes-vous sûr de vouloir supprimer les offres sélectionnées ?",
-            "textDeleteConfirm": "Êtes-vous sûr de vouloir supprimer cette offre ?",
-            "titleBulkDelete": "Supprimer les offres sélectionnées",
-            "titleDelete": "Supprimer l'offre"
+            "textBulkDeleteConfirm": "Voulez-vous vraiment supprimer les devis sélectionnés ?",
+            "textDeleteConfirm": "Voulez-vous vraiment supprimer ce devis ?",
+            "titleBulkDelete": "Supprimer les devis sélectionnés",
+            "titleDelete": "Supprimer le devis"
         },
         "notifications": {
             "messageCommentError": "Le commentaire n'a pas pu être envoyé.",
-            "messageDeleteError": "L'offre n'a pas pu être supprimée.",
-            "messageDetailError": "Les détails de l'offre n'ont pas pu être chargés.",
-            "messageListError": "Les offres n'ont pas pu être chargées.",
-            "messageOfferUpdatedError": "L'offre n'a pas pu être mise à jour.",
-            "messageProductSearchError": "L'offre contient déjà ce produit.",
+            "messageDeleteError": "Le devis n’a pas pu être supprimé.",
+            "messageDetailError": "Les détails du devis n’ont pas pu être chargés.",
+            "messageListError": "Les devis n’ont pas pu être chargés.",
+            "messageOfferUpdatedError": "Le devis n’a pas pu être mis à jour.",
+            "messageProductSearchError": "Le devis contient déjà ce produit.",
             "titleError": "Une erreur s'est produite.",
             "titleProductSearchError": "Le produit n'a pas pu être ajouté."
         }
@@ -157,12 +157,12 @@
     "b2b-salesrep": {
         "customer": {
             "settings": {
-                "isDebtor": "Le client est débiteur",
+                "isDebtor": "Le client est un administrateur de l’entreprise",
                 "isSalesRepresentative": "Le client est un représentant commercial",
-                "labelDebtor": "Marquer comme débiteur",
-                "labelSalesRepresentative": "Marquer en tant que représentant des ventes",
+                "labelDebtor": "Définir comme administrateur de l’entreprise",
+                "labelSalesRepresentative": "Définir comme représentant commercial",
                 "messageSaveError": "Une erreur s'est produite lors de l'enregistrement des nouveaux paramètres.",
-                "noDebtor": "Le client n'est pas débiteur",
+                "noDebtor": "Le client n’est pas un administrateur de l’entreprise",
                 "noSalesRepresentative": "Le client n'est pas un représentant commercial",
                 "salesRepresentativeClientSelection": {
                     "assigned": "Affecté",
@@ -181,23 +181,23 @@
                 "tab": "Configuration B2B",
                 "tabSalesRepresentativeClientSelection": "Clients",
                 "title": "Attribuer des rôles B2B",
-                "titleDebtor": "Débiteur",
-                "titleSalesRepresentative": "Représentant des ventes",
+                "titleDebtor": "Administrateur de l’entreprise",
+                "titleSalesRepresentative": "Représentant commercial",
                 "titleSaveError": "Erreur lors de l'enregistrement"
             }
         },
         "general": {
-            "description": "Affectation du client représentant des ventes",
+            "description": "Affectation des clients aux représentants commerciaux",
             "title": "Représentant commercial B2B"
         }
     },
     "global": {
         "businessEvents": {
             "b2b_budget_notifiy_author": "Notification du budget",
-            "b2b_contact_password_activation_mail": "Activation du compte Contact",
-            "b2b_offer_status_notify_mail": "Modification du statut de l'offre",
-            "b2b_order_clearance_accepted": "Dédouanement de commande accepté",
-            "b2b_order_clearance_inquiry_mail": "Demande d'autorisation de commande"
+            "b2b_contact_password_activation_mail": "Activation du compte employé",
+            "b2b_offer_status_notify_mail": "Modification du statut du devis",
+            "b2b_order_clearance_accepted": "Commande approuvée",
+            "b2b_order_clearance_inquiry_mail": "Demande d’approbation de commande"
         }
     },
     "sw-flow": {
@@ -206,12 +206,12 @@
             "author": "Auteur",
             "b2B": "B2B",
             "budget": "Budget",
-            "clearance": "Dédouanement",
+            "clearance": "Approbation",
             "contact": "Employé",
             "inquiry": "Demande",
             "notifiy": "Notifier",
             "notify": "Notifier",
-            "offer": "Citation",
+            "offer": "Devis",
             "password": "Mot de passe",
             "status": "Statut"
         }
@@ -219,13 +219,13 @@
     "sw-privileges": {
         "permissions": {
             "b2b-offer": {
-                "label": "Offres"
+                "label": "Devis"
             },
             "b2b-user": {
                 "label": "Utilisateur B2B"
             },
             "sales-representative-clients": {
-                "label": "Clients représentant des ventes"
+                "label": "Clients du représentant commercial"
             }
         }
     }
