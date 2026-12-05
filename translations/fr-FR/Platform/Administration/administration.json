@@ -519,7 +519,9 @@
             "SHOPWARE_INVALID_IP": "Veuillez saisir une adresse IP valide.",
             "SHOPWARE_INVALID_IP_CIDR": "Entrez une adresse IP valide ou une adresse IP valide avec un masque CIDR.",
             "THEME__INVALID_SCSS_VAR": "La valeur SCSS « {value} » n'est pas valide pour le type « {type} ».",
-            "c1051bb4-d103-4f74-8988-acbcafc7fdc3": "Ce champ ne doit pas être vide."
+            "c1051bb4-d103-4f74-8988-acbcafc7fdc3": "Ce champ ne doit pas être vide.",
+            "USER__USERNAME_NOT_UNIQUE": "Ce nom d’utilisateur est déjà utilisé.",
+            "USER__USERNAME_WHITESPACE": "Le nom d’utilisateur ne doit pas commencer ni se terminer par un espace."
         },
         "notification": {
             "messageDeleteFailed": "L'entité \"{entityName}\" est toujours utilisée par les modules suivants : ",
@@ -811,7 +813,13 @@
                 "weightOfCartRule": "Poids total de tous les produits",
                 "withTime": "Avec l'heure",
                 "withoutTime": "Sans l'heure",
-                "zipCodeWildcardPlaceholder": "Utilisez « * » comme caractère générique..."
+                "zipCodeWildcardPlaceholder": "Utilisez « * » comme caractère générique...",
+                "deliveryCondition": {
+                    "cart": "Panier entier",
+                    "delivery": "Cette livraison"
+                },
+                "lineItemDimensionLongestAndGirthRule": "Côté le plus long et pourtour de l’article",
+                "lineItemDimensionLongestAndShortestRule": "Côtés le plus long et le plus court de l’article"
             },
             "dataErrorMessage": "Les champs obligatoires n'ont pas tous été complétés.",
             "errors": {
@@ -1408,7 +1416,8 @@
             "enterValidData": "Entrez une valeur valide..."
         },
         "sw-page": {
-            "backButton": "Retour"
+            "backButton": "Retour",
+            "backButtonTo": "Retour à {title}"
         },
         "sw-pagination": {
             "labelItemsPerPage": "Entrées par page :",
@@ -1569,6 +1578,9 @@
                 "light": "Clair",
                 "system": "Système"
             }
+        },
+        "sw-extension-floating-section": {
+            "label": "Contenu des extensions"
         }
     },
     "help-center": {
@@ -1705,7 +1717,12 @@
                     }
                 },
                 "success": "Identifiant de la boutique mis à jour avec succès.",
-                "title": "Modification de l'identifiant de la boutique suggérée"
+                "title": "Modification de l'identifiant de la boutique suggérée",
+                "moveShopPermanently": {
+                    "confirm": "Conserver l’identifiant de la boutique",
+                    "text": "Choisissez cette option uniquement si vous avez définitivement déplacé votre boutique en production vers cette installation. Les applications sont transférées ici et cessent de fonctionner dans l’installation précédente, même si celle-ci est toujours active. Pour une copie de préproduction ou de test, annulez et choisissez « Générer un nouvel identifiant de boutique ».",
+                    "title": "Conserver l’identifiant de la boutique ?"
+                }
             },
             "sw-app-wrong-app-url-modal": {
                 "checkAgain": "Si vous résolvez le problème sans modifier APP_URL, exécutez cette commande pour supprimer cet avertissement :",
@@ -1807,7 +1824,11 @@
                     "openLog": "Ouvrir le fichier journal"
                 },
                 "description": "La modification en masse s'est terminée avec des erreurs.",
-                "title": "Modification en masse - Erreur"
+                "title": "Modification en masse - Erreur",
+                "failedStatusChanges": "Le changement d’état suivant a échoué : | Les {count} changements d’état suivants ont échoué :",
+                "orderLoadFailed": "Impossible de charger la commande. Aucun changement d’état n’a été tenté.",
+                "orderNotFound": "La commande est introuvable ou n’est plus disponible.",
+                "transitionFailed": "Le changement d’état a généré une erreur. Vérifiez l’état actuel de la commande avant de réessayer."
             },
             "messageBeforeTabLeave": "Des modifications en masse sont en cours. Si vous fermez l'onglet, certaines modifications peuvent ne pas être appliquées.",
             "process": {
@@ -1923,6 +1944,11 @@
                 },
                 "transitionInternalComment": {
                     "label": "Commentaire interne sur le changement de statut"
+                },
+                "failedFields": {
+                    "orderDeliveries": "État de la livraison",
+                    "orderTransactions": "État du paiement",
+                    "orders": "État de la commande"
                 }
             },
             "tags": {
@@ -2974,7 +3000,8 @@
                     "label": {
                         "description": "Description",
                         "descriptionAndReviews": "Description du produit et avis",
-                        "reviews": "Avis"
+                        "reviews": "Avis",
+                        "documents": "Documents"
                     }
                 }
             },
@@ -3818,7 +3845,8 @@
                 "actionLabel": "Connexion",
                 "message": "Connectez-vous pour accéder à vos extensions sous licence.",
                 "title": "La session du compte Shopware a expiré"
-            }
+            },
+            "appValidationFailed": "L’application présente des erreurs de validation"
         },
         "mainMenu": {
             "mainMenuItemExtensionStore": "Extensions",
@@ -3985,7 +4013,8 @@
                     "rateLabel": "Évaluer l'extension",
                     "seeDetailsLabel": "Voir les détails",
                     "uninstallLabel": "Désinstaller",
-                    "updateLabel": "Mettre à jour vers la version {version}"
+                    "updateLabel": "Mettre à jour vers la version {version}",
+                    "cancelSubscriptionLabel": "Résilier l’abonnement"
                 },
                 "inactiveLabel": "(inactif)",
                 "installExtensionLabel": "Installer",
@@ -4097,7 +4126,10 @@
                 "description": "Si vous supprimez l'extension, vous ne pouvez plus l'utiliser.",
                 "labelCancel": "Résilier et supprimer",
                 "titleCancel": "Résilier et supprimer « {extensionName} »",
-                "titleRemove": "Supprimer « {extensionName} »"
+                "titleRemove": "Supprimer « {extensionName} »",
+                "alertCancelSubscription": "Voulez-vous vraiment résilier l’abonnement ?",
+                "labelCancelSubscription": "Résilier l’abonnement",
+                "titleCancelSubscription": "Résilier l’abonnement à « {extensionName} »"
             },
             "sw-extension-uninstall-modal": {
                 "alert": "Êtes-vous sûr de vouloir désinstaller l'extension ?",
@@ -5081,7 +5113,8 @@
         "table": {
             "plugin": "Extension"
         },
-        "title": "Avertissement concernant une extension"
+        "title": "Avertissement concernant une extension",
+        "removeExternally": "Supprimer en dehors de l’administration, par exemple avec Composer."
     },
     "sw-login": {
         "general": {
@@ -5503,7 +5536,8 @@
             "permissionTitle": "Cette application obtient vos autorisations",
             "redirectHint": "Vous allez être redirigé vers {host}",
             "title": "{clientName} veut accéder à {shopName}",
-            "trustHint": "N'autorisez l'accès que si vous faites confiance à cette application et si vous avez lancé cette demande vous-même."
+            "trustHint": "N'autorisez l'accès que si vous faites confiance à cette application et si vous avez lancé cette demande vous-même.",
+            "permissionHintResource": "L’application peut accéder aux données et effectuer des actions en votre nom avec les mêmes autorisations que votre compte utilisateur. Si vous êtes administrateur, cela comprend un accès complet à votre boutique. L’application ne peut utiliser cet accès que via le point d’accès MCP {resource}."
         },
         "error": {
             "generic": "La demande d'autorisation n'a pas pu être traitée.",
@@ -5837,7 +5871,8 @@
             "textMissingProductLineItemsDescription": "Les prix de ces produits ne peuvent pas être recalculés. Par conséquent, ces articles seront convertis en articles personnalisés lors de l'enregistrement de cette commande.",
             "textPromotionRemoved": "La remise {promotion} a été supprimée",
             "textUnsavedChanges": "Certaines modifications n'ont pas été enregistrées. Veuillez enregistrer avant de modifier ce champ.",
-            "tooltipNestedLineItemsButton": "Cette ligne contient des sous-éléments."
+            "tooltipNestedLineItemsButton": "Cette ligne contient des sous-éléments.",
+            "summaryLabelShipmentShippingCosts": "frais de livraison de l’envoi {count} ({shippingMethod})"
         },
         "detailCustomerComment": {
             "title": "Informations complémentaires :"
@@ -6107,7 +6142,8 @@
             "titleNewOrder": "Nouvelle commande",
             "tooltip": {
                 "customerUnavailable": "Ce client ne peut utiliser qu'un seul canal de vente. Le canal de vente est actuellement inactif ou n'existe plus."
-            }
+            },
+            "messageCancelCartError": "Le panier n’a pas pu être abandonné."
         },
         "invalidPromotionModal": {
             "buttonConfirm": "OK",
@@ -6432,6 +6468,9 @@
             },
             "users_and_permissions": {
                 "label": "Utilisateurs et autorisations"
+            },
+            "webhook": {
+                "label": "Webhooks"
             }
         },
         "roles": {
@@ -6556,7 +6595,8 @@
             "tabSeo": "Référencement",
             "tabSpecifications": "Spécifications",
             "tabVariation": "Variantes",
-            "textHeadline": "Nouveau produit"
+            "textHeadline": "Nouveau produit",
+            "buttonOpenInStorefront": "Ouvrir dans la boutique en ligne"
         },
         "detailBase": {
             "cardSubtitleDownloads": "Ajoutez des fichiers à votre produit numérique.",
@@ -6651,7 +6691,13 @@
                 "label": "Étiquettes",
                 "placeholder": "Sélectionnez des étiquettes..."
             },
-            "toPlaceholder": "Saisissez la valeur finale..."
+            "toPlaceholder": "Saisissez la valeur finale...",
+            "documentsFilter": {
+                "label": "Documents",
+                "placeholder": "Sélectionnez un statut de document...",
+                "textHasCriteria": "Au moins un document attribué",
+                "textNoCriteria": "Aucun document attribué"
+            }
         },
         "general": {
             "backToGeneralOverview": "Revenir à l'aperçu général",
@@ -6667,7 +6713,8 @@
             "mainMenuItemOverview": "Vue d'ensemble",
             "placeholderSearchBar": "Rechercher parmi tous les produits...",
             "textAdvancedMode": "Mode avancé",
-            "tooltipModeSettings": "Paramètres du mode"
+            "tooltipModeSettings": "Paramètres du mode",
+            "backToMainProduct": "Produit principal"
         },
         "layout": {
             "subtitle": "Vous pouvez modifier les pages détaillées du produit en affectant des mises en page personnalisées. Si aucune mise en page personnalisée n'est affectée ici, la mise en page par défaut sera utilisée.",
@@ -6774,6 +6821,14 @@
             "taxRateHelpText": {
                 "label": "Ajustez le taux de TVA applicable. Un taux de TVA par défaut et jusqu’à deux taux réduits sont prédéfinis pour la plupart des pays. Si vous avez activé un service de calcul des taxes, celui-ci peut remplacer le taux défini. Vous pouvez vérifier et modifier les taux de TVA, en ajouter et les attribuer à des pays dans les {link}.",
                 "linkText": "paramètres"
+            },
+            "displayPrices": {
+                "description": "Affiché aux clients.",
+                "title": "Prix de vente"
+            },
+            "purchasePrices": {
+                "description": "Non affiché aux clients. Réservé aux calculs internes.",
+                "title": "Prix d’achat"
             }
         },
         "prices": {
@@ -7037,6 +7092,81 @@
             "placeholderVisibility": "Sélectionnez des canaux de vente...",
             "textHeadline": "Déterminer la visibilité par canal de vente",
             "visibilityModalDescription": "L’option « Masquer dans les listes » exclut le produit des listes de produits, des carrousels et des listes de ventes croisées. L’option « Masquer dans les listes et la recherche » l’exclut également des résultats de recherche. Le produit reste accessible par son URL."
+        },
+        "documentForm": {
+            "addLanguageVersion": "Ajouter la version {language}",
+            "applySuccess": "Le document « {name} » a été appliqué. | Le document « {name} » a été appliqué et mis à jour dans {count} variante. | Le document « {name} » a été appliqué et mis à jour dans {count} variantes.",
+            "applyToVariants": "Appliquer aussi aux variantes dont l’héritage des documents a été supprimé",
+            "applyToVariantsHelp": "Met également à jour le document dans les variantes dont l’héritage a été supprimé, à condition que leur copie conserve le même nom et le même fichier. Les variantes qui héritent des documents du produit parent sont mises à jour dans tous les cas.",
+            "bulkRemoveDescription": "Les documents sélectionnés sont retirés du produit dans toutes les langues. Les fichiers restent dans les médias.",
+            "bulkRemoveLanguageVersionSuccess": "Les versions {language} de {count} documents ont été supprimées.",
+            "bulkRemoveLanguageVersionTitle": "Supprimer les versions {language} de {count} documents ?",
+            "bulkRemoveSuccess": "{count} documents ont été retirés.",
+            "bulkRemoveTitle": "Retirer {count} documents ?",
+            "buttonAdd": "Ajouter des documents",
+            "cardSubtitle": "Fichiers que les clients peuvent télécharger sur la page produit dans la boutique en ligne.",
+            "cardTitle": "Documents ({count})",
+            "changedForLanguage": "Modifié pour cette langue.",
+            "columnFileName": "Fichier",
+            "columnFileSize": "Taille",
+            "columnFileType": "Format",
+            "columnPosition": "Position",
+            "columnTitle": "Nom",
+            "contextDownload": "Télécharger",
+            "contextMoveDown": "Déplacer vers le bas",
+            "contextMoveUp": "Déplacer vers le haut",
+            "defaultLanguage": "langue par défaut",
+            "draftHint": "Les modifications seront appliquées après l’enregistrement du produit.",
+            "editTitle": "Modifier le document",
+            "emptyDescription": "Ajoutez des fichiers tels que des notices, des fiches techniques ou des certificats. Les clients pourront les télécharger sur la page produit dans la boutique en ligne.",
+            "emptyDescriptionOtherLanguage": "Passez à la langue de contenu par défaut ({language}) pour ajouter des documents.",
+            "emptyState": "Aucun document pour le moment",
+            "errorDocumentDuplicated": "Ce fichier est déjà attribué au produit.",
+            "errorFileRequired": "Sélectionnez un fichier.",
+            "errorLoadMedia": "Le fichier importé n’a pas pu être chargé. Réessayez.",
+            "errorLoadVariants": "Les documents des variantes n’ont pas pu être chargés. Réessayez.",
+            "errorNameRequired": "Saisissez un nom.",
+            "errorSaveVariants": "Le produit a été enregistré, mais ses variantes n’ont pas pu être mises à jour.",
+            "fileFallbackHint": "Si aucun fichier n’est renseigné ici, les clients obtiennent celui de la langue de repli.",
+            "fileUploadLabel": "Importation de fichiers",
+            "nameHint": "Ce nom s’affiche pour les clients sur la page produit.",
+            "removeDescription": "Le document est retiré du produit dans toutes les langues. Le fichier reste dans les médias.",
+            "removeFromVariants": "Retirer aussi des variantes dont l’héritage des documents a été supprimé",
+            "removeFromVariantsHelp": "Retire également le document des variantes dont l’héritage a été supprimé, à condition que leur copie conserve le même nom et le même fichier. Le document est retiré dans tous les cas des variantes qui héritent des documents du produit parent.",
+            "removeLanguageVersion": "Supprimer la version {language}",
+            "removeLanguageVersionDescription": "La version {language} sera supprimée. Les valeurs de repli du nom et du fichier seront utilisées à la place. Le fichier restera disponible dans les médias.",
+            "removeLanguageVersionSuccess": "La version {language} de « {name} » a été supprimée.",
+            "removeLanguageVersionTitle": "Supprimer la version {language} de « {name} » ?",
+            "removeSuccess": "« {name} » a été retiré. | « {name} » a été retiré, y compris de {count} variante. | « {name} » a été retiré, y compris de {count} variantes.",
+            "removeTitle": "Retirer « {name} » ?",
+            "restoreInheritanceButton": "Rétablir l’héritage",
+            "restoreInheritanceDescription": "La variante reprend les documents du produit parent, avec les mêmes noms, fichiers et ordre d’affichage. Les modifications propres à cette variante seront perdues.",
+            "restoreInheritanceSuccess": "Cette variante utilise à nouveau les documents du produit parent.",
+            "restoreInheritanceTitle": "Rétablir l’héritage de tous les documents ?",
+            "unlinkToAdd": "Supprimez l’héritage pour ajouter des documents propres à cette variante.",
+            "uploadHint": "{extensions}, jusqu’à {size} par fichier.",
+            "variantOnly": "Uniquement pour cette variante"
+        },
+        "openInStorefrontModal": {
+            "checks": {
+                "hasDomain": "Le canal de vente n’a pas de domaine.",
+                "inStock": "Le produit est épuisé et ce canal de vente masque les produits épuisés configurés en « Vente jusqu’à épuisement du stock ».",
+                "inStockPossibly": "Le produit est épuisé et ce canal de vente peut masquer les produits épuisés configurés en « Vente jusqu’à épuisement du stock ».",
+                "maintenanceAllowlist": "Les URL du produit ne peuvent pas être chargées : le canal de vente est en maintenance et votre adresse IP ne figure pas sur sa liste d’adresses autorisées.",
+                "productActive": "Le produit est inactif.",
+                "salesChannelActive": "Le canal de vente est inactif.",
+                "storefrontShowsProduct": "Ce canal de vente n’affiche pas le produit, par exemple en raison de sa visibilité, de son stock ou d’une extension installée."
+            },
+            "description": "Choisissez le canal de vente dans lequel vous souhaitez ouvrir le produit.",
+            "infoDomainsWithoutValidUrl": "Ce domaine n’a pas d’URL http ou https valide : {urls} | Ces domaines n’ont pas d’URL http ou https valide : {urls}",
+            "infoNoSalesChannels": "Le produit n’est attribué à aucun canal de vente Storefront.",
+            "infoUnsavedChanges": "Le produit comporte des modifications non enregistrées. La boutique en ligne affiche le dernier état enregistré.",
+            "labelDomains": "Domaines",
+            "labelSalesChannel": "Canal de vente",
+            "maintenanceHint": "Le canal de vente est en maintenance. Seules les adresses IP de sa liste d’adresses autorisées peuvent y accéder.",
+            "notificationOpenInStorefrontError": "Les URL du produit dans la boutique en ligne n’ont pas pu être chargées.",
+            "placeholderSalesChannel": "Sélectionnez un canal de vente...",
+            "title": "Ouvrir dans la boutique en ligne"
         }
     },
     "sw-product-stream": {
@@ -7165,7 +7295,8 @@
                 "visibility": "Visibilité",
                 "visible": "Visibilité",
                 "weight": "Poids",
-                "width": "Largeur"
+                "width": "Largeur",
+                "documents": "Possède des documents"
             }
         },
         "general": {
@@ -8091,7 +8222,8 @@
                 },
                 "singleProducts": "Sélection de produits",
                 "singleProductsEmptyState": "Aucun autre produit n'a été trouvé",
-                "title": "Ajouter des produits"
+                "title": "Ajouter des produits",
+                "buttonAddProducts": "Ajouter jusqu’à {productCount} produit | Ajouter jusqu’à {productCount} produits"
             },
             "productComparison": {
                 "accessKey": "Clé d'accès",
@@ -8200,7 +8332,12 @@
                 "columnProductNumber": "Référence produit",
                 "inheritVariantNotRemovableTooltip": "L'affectation de cette variante au canal de vente est héritée de son produit principal.",
                 "titleEmptyState": "Aucun produit pour le moment",
-                "titleEmptyStateTable": "Aucun produit correspondant n'a été trouvé"
+                "titleEmptyStateTable": "Aucun produit correspondant n'a été trouvé",
+                "messageCategoryLimitExceeded": "Vous pouvez ajouter jusqu’à {limit} catégories à la fois. Réduisez votre sélection et réessayez.",
+                "messageProductLimitExceeded": "Vous pouvez ajouter jusqu’à {limit} produits à la fois. Réduisez votre sélection et réessayez.",
+                "messageProductStreamLimitExceeded": "Vous pouvez ajouter jusqu’à {limit} groupes de produits dynamiques à la fois. Réduisez votre sélection et réessayez.",
+                "messageProductsAssigned": "{count} produit a été affecté au canal de vente. | {count} produits ont été affectés au canal de vente.",
+                "messageProductsAssignmentIncomplete": "{count} produit a été affecté au canal de vente pour le moment. Ajoutez à nouveau la même sélection pour affecter les produits restants. | {count} produits ont été affectés au canal de vente pour le moment. Ajoutez à nouveau la même sélection pour affecter les produits restants."
             },
             "serviceCategory": "Point d'entrée de la navigation de service du pied de page",
             "snippetSetGroupOther": "Autres jeux de textes",
@@ -8748,7 +8885,22 @@
             "notificationErrorMessage": "Erreur, le groupe de clients n'a pas pu être enregistré.",
             "placeholderName": "Saisir un nom...",
             "placeholderNewCustomerGroup": "Nouveau groupe de clients...",
-            "registrationForm": "Formulaire d'inscription personnalisé"
+            "registrationForm": "Formulaire d'inscription personnalisé",
+            "priceBasis": {
+                "grossDescription": "Les prix TTC restent identiques lorsque les taux de taxe changent. Si les prix sont affichés HT, ils sont calculés à partir du taux de taxe du pays du client. Les commandes exonérées de taxes sont toujours facturées au prix HT.",
+                "grossLabel": "Le prix TTC reste constant",
+                "label": "Base de prix",
+                "netDescription": "Les prix HT restent identiques lorsque les taux de taxe changent. Les prix TTC sont calculés à partir du taux de taxe du pays du client et ne correspondent pas nécessairement à des montants ronds (10,00 € HT donnent 11,90 € TTC à 19 % et 12,00 € TTC à 20 %).",
+                "netLabel": "Le prix HT reste constant"
+            },
+            "registrationFormTitle": "Formulaire d’inscription",
+            "taxDisplay": {
+                "grossDescription": "Les prix sont affichés toutes taxes comprises.",
+                "grossLabel": "TTC",
+                "label": "Affichage des prix",
+                "netDescription": "Les prix sont affichés hors taxes.",
+                "netLabel": "HT"
+            }
         },
         "general": {
             "buttonCreate": "Créer un groupe de clients",
@@ -8757,7 +8909,9 @@
         },
         "list": {
             "columnDisplayGross": "Affichage des prix",
-            "columnName": "Nom"
+            "columnName": "Nom",
+            "columnPriceBasis": "Base de prix",
+            "columnRegistrationActive": "Formulaire d’inscription personnalisé"
         },
         "modal": {
             "seoUrl": {
@@ -9352,7 +9506,9 @@
             "placeholderSimpleModeImpossible": "Mode avancé actif",
             "placeholderStart": "Saisir un numéro de début...",
             "placeholderSuffix": "Saisir un suffixe...",
-            "textHeadline": "Nouvelle plage de numéros"
+            "textHeadline": "Nouvelle plage de numéros",
+            "patternCollisionWarning": "Le format « {pattern} » est aussi utilisé par « {names} » pour le même type de document. Les numéros doivent être uniques pour chaque type de document : les deux plages risquent donc de générer un même numéro. Ajoutez un préfixe ou un suffixe propre à chaque plage.",
+            "patternCollisionWarningTitle": "Format déjà utilisé par une autre plage de numéros"
         },
         "general": {
             "infoGlobal": "Vous ne pouvez pas modifier le type d’une plage de numéros globale. Vous pouvez toutefois créer des plages supplémentaires pour la plupart des types et pour des canaux de vente spécifiques depuis la vue d’ensemble.",
@@ -10444,7 +10600,14 @@
         "detail": {
             "fieldLabels": {
                 "name": "Nom de l’unité de mesure",
-                "shortCode": "Code abrégé"
+                "shortCode": "Code abrégé",
+                "uneceCode": "Code d’unité (UN/ECE)"
+            },
+            "helpTexts": {
+                "uneceCode": "Code normalisé pour les factures électroniques et les intégrations, par exemple KGM pour le kilogramme."
+            },
+            "placeholders": {
+                "uneceCode": "Sélectionner un code d’unité…"
             }
         },
         "empty-state": {
@@ -10459,11 +10622,54 @@
         },
         "grid": {
             "columnName": "Unité de mesure",
-            "columnShortCode": "Abréviation"
+            "columnShortCode": "Abréviation",
+            "columnUneceCode": "Code d’unité"
         },
         "notification": {
             "errorMessage": "L’unité de mesure n’a pas pu être enregistrée. Renseignez tous les champs obligatoires.",
-            "successMessage": "L'unité de mesure a bien été enregistrée."
+            "successMessage": "L'unité de mesure a bien été enregistrée.",
+            "errorLoadingUneceCodes": "Impossible de charger les codes d’unité."
+        },
+        "uneceCodes": {
+            "ANN": "année",
+            "C62": "unité",
+            "CLT": "centilitre",
+            "CMT": "centimètre",
+            "DAY": "jour",
+            "DZN": "douzaine",
+            "E48": "unité de service",
+            "FOT": "pied",
+            "GRM": "gramme",
+            "H87": "pièce",
+            "HUR": "heure",
+            "INH": "pouce",
+            "KGM": "kilogramme",
+            "KMT": "kilomètre",
+            "KWH": "kilowattheure",
+            "LBR": "livre",
+            "LS": "forfait",
+            "LTR": "litre",
+            "MGM": "milligramme",
+            "MIN": "minute",
+            "MLT": "millilitre",
+            "MMT": "millimètre",
+            "MON": "mois",
+            "MTK": "mètre carré",
+            "MTQ": "mètre cube",
+            "MTR": "mètre",
+            "ONZ": "once",
+            "P1": "pour cent",
+            "PR": "paire",
+            "SET": "lot",
+            "TNE": "tonne",
+            "WEE": "semaine",
+            "XBG": "sac",
+            "XBO": "bouteille",
+            "XBX": "boîte",
+            "XCA": "boîte métallique",
+            "XCT": "carton",
+            "XPK": "colis",
+            "XPX": "palette"
         }
     },
     "sw-settings-usage-data": {
@@ -10699,6 +10905,11 @@
             "textAlign": "Alignement du texte",
             "underline": "Souligné",
             "undo": "Annuler"
+        },
+        "childSearch": {
+            "label": "Rechercher des entrées",
+            "noResults": "Aucun résultat trouvé.",
+            "placeholder": "Rechercher..."
         }
     },
     "sw-text-editor-toolbar-button-cms-data-mapping": {
@@ -10764,7 +10975,8 @@
                             "label": "Portable"
                         },
                         "sw-logo-share": {
-                            "label": "Icône d’application et de partage"
+                            "label": "Icône d’application et de partage",
+                            "helpText": "Utilisé comme icône d’application lorsque la boutique est ajoutée à l’écran d’accueil d’un appareil iOS (apple-touch-icon). Format recommandé : PNG, 180 × 180 px."
                         },
                         "sw-logo-tablet": {
                             "helpText": "Affiché pour une largeur d’affichage comprise entre 767px et 991px.",
@@ -11059,7 +11271,8 @@
                 "messageEmptyTitle": "Pas encore de rôles",
                 "notification": {
                     "deleteError": {
-                        "message": "Le rôle \"{name}\" n'a pas pu être supprimé."
+                        "message": "Le rôle \"{name}\" n'a pas pu être supprimé.",
+                        "FRAMEWORK__WEBHOOK_ACL_ROLE_USED_BY_WEBHOOK": "Le webhook {webhookNames} l’utilise. | Les webhooks {webhookNames} l’utilisent."
                     },
                     "deleteSuccess": {
                         "message": "Rôle \"{name}\" supprimé."
@@ -11219,5 +11432,94 @@
     "sw-wizard": {
         "finishButton": "Terminer",
         "nextButton": "Suivant"
+    },
+    "sw-settings-webhook": {
+        "deliveries": {
+            "buttonBack": "Retour aux envois",
+            "columnCode": "Code",
+            "columnDate": "Date",
+            "columnDuration": "Durée",
+            "columnPayload": "Données envoyées",
+            "columnResponse": "Réponse",
+            "columnStatus": "Statut",
+            "durationSeconds": "{seconds} s",
+            "durationUnderOneSecond": "< 1 s",
+            "emptyStateDescription": "Les envois apparaissent ici lorsque l’événement se produit.",
+            "emptyStateHeadline": "Aucun envoi pour le moment",
+            "hiddenDescription": "Seul le propriétaire de ce webhook ou un administrateur peut consulter ses envois.",
+            "hiddenHeadline": "Aucun envoi à afficher",
+            "loadErrorDescription": "Fermez la liste des envois, puis rouvrez-la pour réessayer.",
+            "loadErrorHeadline": "Impossible de charger les envois",
+            "noBody": "La réponse ne contient aucun corps.",
+            "noResponse": "Aucune réponse reçue.",
+            "status": {
+                "failed": "Échec",
+                "not_permitted": "Non autorisé",
+                "pending_retry": "Nouvelle tentative en cours",
+                "queued": "En attente",
+                "running": "Envoi en cours",
+                "success": "Transmis"
+            },
+            "tabPayload": "Données envoyées",
+            "tabResponse": "Réponse",
+            "title": "Envois de « {name} »"
+        },
+        "general": {
+            "descriptionTextModule": "Consulter et gérer les webhooks des utilisateurs, des intégrations et des applications",
+            "mainMenuItemGeneral": "Webhooks"
+        },
+        "list": {
+            "actionEditRoles": "Limiter aux rôles",
+            "actionSetSecret": "Définir le secret de signature",
+            "actionShowDeliveries": "Afficher les envois",
+            "allOwnerRoles": "Tous les rôles du propriétaire",
+            "columnActive": "Actif",
+            "columnErrorCount": "Erreurs",
+            "columnEvent": "Événement",
+            "columnName": "Nom",
+            "columnOwner": "Propriétaire",
+            "columnRoles": "Limité à",
+            "columnUrl": "URL",
+            "deletedRole": "Rôle supprimé",
+            "emptyStateDescription": "Les webhooks créés via l’API ou déclarés par des applications apparaissent ici.",
+            "emptyStateHeadline": "Aucun webhook pour le moment",
+            "loadErrorDescription": "Rechargez la page pour réessayer.",
+            "loadErrorHeadline": "Impossible de charger les webhooks",
+            "messageDeleteError": "Le webhook n’a pas pu être supprimé.",
+            "messageSaveError": "Le webhook « {name} » n’a pas pu être enregistré.",
+            "messageSaveSuccess": "Le webhook « {name} » a été enregistré.",
+            "ownerApp": "Application",
+            "ownerAppIntegration": "Intégration d’application",
+            "ownerFilter": "Propriétaire",
+            "ownerFilterApps": "Applications",
+            "ownerFilterServices": "Services",
+            "ownerFilterUsers": "Utilisateurs",
+            "ownerIntegration": "Intégration",
+            "ownerUser": "Utilisateur",
+            "placeholderSearchBar": "Rechercher des webhooks...",
+            "tooltipAppInactive": "L’application associée à ce webhook est inactive : le webhook n’est donc pas envoyé.",
+            "tooltipAppWebhookNotDeletable": "Ce webhook appartient à une application.",
+            "tooltipAppWebhookNotEditable": "Les webhooks des applications ne peuvent pas être limités à des rôles.",
+            "tooltipWebhookNotOwned": "Seul le propriétaire de ce webhook ou un administrateur peut le supprimer.",
+            "tooltipWebhookNotOwnedEdit": "Seul le propriétaire de ce webhook ou un administrateur peut le modifier."
+        },
+        "roles": {
+            "helpText": "Le webhook transmet uniquement les événements accessibles à ces rôles. Laissez ce champ vide pour utiliser tous les rôles du propriétaire.",
+            "hintUnheldRoles": "Le propriétaire ne possède plus les rôles suivants. Le webhook ne peut donc pas les utiliser : {roles}",
+            "label": "Rôles",
+            "messageEventNotCovered": "Ces rôles n’autorisent pas l’accès à l’événement de « {name} ». Choisissez des rôles qui y ont accès.",
+            "placeholder": "Tous les rôles du propriétaire",
+            "title": "Limiter « {name} » à des rôles"
+        },
+        "secret": {
+            "buttonGenerate": "Générer",
+            "description": "Chaque envoi comporte un en-tête shopware-shop-signature contenant la signature HMAC-SHA256 du corps de la requête, calculée avec ce secret. Le destinataire l’utilise pour vérifier que la requête provient de cette boutique. L’enregistrement remplace immédiatement le secret actuel : le destinataire doit donc être configuré avec le nouveau secret.",
+            "hintShownOnce": "Copiez le secret avant d’enregistrer. Il ne pourra plus être affiché ensuite.",
+            "labelSecret": "Secret",
+            "messageSaveError": "Le secret de signature de « {name} » n’a pas pu être enregistré.",
+            "messageSaveSuccess": "Le secret de signature de « {name} » a été enregistré.",
+            "placeholderSecret": "Saisir le secret du destinataire ou en générer un",
+            "title": "Secret de signature de « {name} »"
+        }
     }
 }

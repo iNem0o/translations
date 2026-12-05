@@ -35,7 +35,9 @@
         "vat-id-missing": "Un numéro de TVA est requis pour le pays de votre adresse de facturation. Veuillez en ajouter un à votre profil <a href=\"%url%\">ici</a>.",
         "checkout-gateway-error": "%reason%",
         "billing-address-missing": "Votre adresse de facturation n'est plus disponible. Veuillez ajouter une nouvelle adresse de facturation à votre compte avant de passer commande.",
-        "shipping-address-missing": "Votre adresse de livraison n'est plus disponible. Veuillez ajouter une nouvelle adresse de livraison à votre compte avant de passer commande."
+        "shipping-address-missing": "Votre adresse de livraison n'est plus disponible. Veuillez ajouter une nouvelle adresse de livraison à votre compte avant de passer commande.",
+        "label": "Un article de votre panier n’a pas de nom et ne peut pas être commandé.",
+        "price": "Un article de votre panier n’a pas de prix et ne peut pas être commandé."
     },
     "document": {
         "invoiceNumber": "Facture n° %invoiceNumber%",

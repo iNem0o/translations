@@ -237,7 +237,9 @@
             "isFinal": "Il s’agit du dernier encaissement",
             "isFinalHint": "Cet encaissement est marqué comme le dernier, alors qu’il ne couvre pas la totalité du montant.",
             "maxAmount": "Montant maximal",
-            "successMessage": "L’encaissement a été effectué."
+            "successMessage": "L’encaissement a été effectué.",
+            "failedMessage": "PayPal n’a pas pu effectuer l’encaissement. L’état du paiement n’a pas été modifié.",
+            "pendingMessage": "PayPal traite encore l’encaissement. L’état du paiement sera mis à jour lorsque PayPal transmettra le résultat par webhook. À défaut, vérifiez l’encaissement dans PayPal."
         },
         "errorPage": {
             "canceledPaymentContent": "Ce message indique probablement que le client a annulé le paiement. PayPal supprime les paiements annulés après un certain délai ; ils ne sont alors plus disponibles.",
@@ -320,7 +322,9 @@
                 "label": "Motif",
                 "placeholder": "Saisissez un motif"
             },
-            "successMessage": "Le remboursement a été effectué."
+            "successMessage": "Le remboursement a été effectué.",
+            "failedMessage": "PayPal n’a pas pu effectuer le remboursement. L’état du paiement n’a pas été modifié.",
+            "pendingMessage": "PayPal traite encore le remboursement. L’état du paiement sera mis à jour lorsque PayPal transmettra le résultat par webhook. À défaut, vérifiez le remboursement dans PayPal."
         },
         "tabs": {
             "order": "PayPal",

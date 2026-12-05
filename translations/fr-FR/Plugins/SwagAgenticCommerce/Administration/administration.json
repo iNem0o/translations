@@ -81,8 +81,23 @@
                     "transportRestDescription": "REST : API HTTP standard.",
                     "transportsLabel": "Transports",
                     "unsavedMessage": "Vous avez des modifications non enregistrées. Consultez l'onglet Aperçu, puis enregistrez le canal de vente pour les appliquer.",
-                    "unsavedTitle": "Modifications non enregistrées"
-                }
+                    "unsavedTitle": "Modifications non enregistrées",
+                    "platformAllowlistHelpText": "Saisissez le nom d’hôte de l’URL du profil de la plateforme. Les sous-domaines sont également pris en compte : platform.example couvre aussi api.platform.example.",
+                    "platformAllowlistHintAll": "Toute plateforme disposant d’un profil valide peut utiliser ce canal de vente. Les plateformes de cette liste sont exemptées de la limite de fréquence appliquée aux recherches de plateformes inconnues par la boutique. Si votre développeur a défini une liste d’agents autorisés pour ce canal, elle reste applicable.",
+                    "platformAllowlistHintListed": "Seules les plateformes de cette liste peuvent utiliser ce canal de vente. Si la liste est vide, seuls les agents dont le profil est hébergé sur le domaine de cette boutique sont acceptés. Si votre développeur a défini d’autres listes d’autorisation pour ce canal, celles-ci sont prioritaires.",
+                    "platformAllowlistInvalid": "Saisissez un nom d’hôte, par exemple platform.example, ou collez l’URL du profil de la plateforme.",
+                    "platformAllowlistLabel": "Plateformes d’agents autorisées",
+                    "platformAllowlistLabelAll": "Plateformes d’agents préapprouvées",
+                    "platformAllowlistPlaceholder": "Par exemple, platform.example",
+                    "platformPolicyAll": "Toutes les plateformes",
+                    "platformPolicyHelpText": "Les agents s’identifient au moyen d’une URL de profil. L’option « Toutes les plateformes » accepte toute plateforme disposant d’un profil valide, conformément à la spécification UCP. L’option « Plateformes de la liste uniquement » n’accepte que les plateformes renseignées ci-dessous.",
+                    "platformPolicyLabel": "Qui peut acheter via UCP",
+                    "platformPolicyListed": "Plateformes de la liste uniquement",
+                    "readOnlyMessage": "Vous pouvez consulter cette configuration, mais seuls les utilisateurs disposant de l’autorisation de modification UCP peuvent la modifier et l’enregistrer.",
+                    "webhookHostNotListed": "Les mises à jour des commandes de ce canal de vente sont envoyées à {host}. Votre développeur a défini cette URL de webhook. Ajoutez également {host} à la liste ou demandez à votre développeur de supprimer l’URL du webhook."
+                },
+                "messageRequiredSettingsMissing": "Un paramètre obligatoire du flux est manquant. Renseignez le champ indiqué, puis enregistrez à nouveau.",
+                "messageRequiredSettingsMissingOnGeneralTab": "Un paramètre obligatoire du flux est manquant. Renseignez le champ indiqué dans l’onglet Général, puis enregistrez à nouveau."
             },
             "productExport": {
                 "insights": {
@@ -102,7 +117,8 @@
                     "turnoverCardHeadline": "Chiffre d’affaires attribué au canal"
                 },
                 "tabInsights": "Statistiques"
-            }
+            },
+            "contentDenied": "Vous n’avez pas l’autorisation de consulter ce contenu."
         },
         "modal": {
             "messageNoProductStreams": "Vous devez d’abord créer un groupe de produits dynamique pour pouvoir créer des canaux de vente de type comparaison de produits ou commerce agentique."
@@ -116,6 +132,13 @@
             "columnUcp": "UCP",
             "ucpExposed": "Accessible",
             "ucpOff": "Désactivé"
+        }
+    },
+    "sw-privileges": {
+        "permissions": {
+            "ucp": {
+                "label": "UCP (Universal Commerce Protocol)"
+            }
         }
     }
 }
